@@ -3733,6 +3733,12 @@
 		(uuid "168884de-2337-4a85-891a-80fa06a1fe8e")
 	)
 	(junction
+		(at 233.68 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28c6f676-477a-42e6-92d3-465506af8836")
+	)
+	(junction
 		(at 87.63 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3749,6 +3755,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8d414383-b813-4d56-a2f6-c7bacddd4338")
+	)
+	(junction
+		(at 196.85 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99e3cd33-877c-4f3e-a294-ab8cc1c5168c")
 	)
 	(junction
 		(at 24.13 81.28)
@@ -3934,6 +3946,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 16.51) (xy 233.68 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a6972e6-de3f-4cda-b323-af4202089f7f")
+	)
+	(wire
+		(pts
 			(xy 45.72 142.24) (xy 53.34 142.24)
 		)
 		(stroke
@@ -3971,6 +3993,16 @@
 			(type default)
 		)
 		(uuid "27373b2c-25ff-4863-8037-4bcfa71848b4")
+	)
+	(wire
+		(pts
+			(xy 219.71 16.51) (xy 233.68 16.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a1dd3e7-a740-4610-abd6-9de2b84884bf")
 	)
 	(wire
 		(pts
@@ -4081,6 +4113,16 @@
 			(type default)
 		)
 		(uuid "3f0d6152-1c33-4cf8-afef-950bd62e8d6c")
+	)
+	(wire
+		(pts
+			(xy 196.85 25.4) (xy 200.66 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3feb2d10-33b8-4bdb-89f3-a0be54d6f419")
 	)
 	(wire
 		(pts
@@ -4284,6 +4326,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 25.4) (xy 237.49 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ed9a874-4331-4dc7-98b9-3834e24cefce")
+	)
+	(wire
+		(pts
 			(xy 81.28 114.3) (xy 69.85 114.3)
 		)
 		(stroke
@@ -4291,6 +4343,16 @@
 			(type default)
 		)
 		(uuid "72f5c0ea-3b65-4b21-859a-3b55cf804e67")
+	)
+	(wire
+		(pts
+			(xy 212.09 16.51) (xy 196.85 16.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75dae647-46e5-4291-9336-cb85783e9e10")
 	)
 	(wire
 		(pts
@@ -4354,7 +4416,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 25.4) (xy 200.66 25.4)
+			(xy 194.31 25.4) (xy 196.85 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4754,7 +4816,17 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 22.86) (xy 233.68 25.4)
+			(xy 196.85 16.51) (xy 196.85 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef99a53a-7b27-422e-98e2-5dfdaae0b80e")
+	)
+	(wire
+		(pts
+			(xy 237.49 22.86) (xy 237.49 25.4)
 		)
 		(stroke
 			(width 0)
@@ -9107,7 +9179,7 @@
 	)
 	(symbol
 		(lib_id "power:+48V")
-		(at 233.68 22.86 0)
+		(at 237.49 22.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9118,7 +9190,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa9b0d13-4ba7-49ec-8806-f18daeb649c6")
 		(property "Reference" "#PWR035"
-			(at 233.68 26.67 0)
+			(at 237.49 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9129,7 +9201,7 @@
 			)
 		)
 		(property "Value" "+48V"
-			(at 233.68 17.78 0)
+			(at 237.49 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9139,7 +9211,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 22.86 0)
+			(at 237.49 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9150,7 +9222,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 22.86 0)
+			(at 237.49 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9161,7 +9233,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+48V\""
-			(at 233.68 22.86 0)
+			(at 237.49 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9521,6 +9593,85 @@
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
 					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 215.9 16.51 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c0888154-c7f7-4d8d-8216-7ebd1bab578f")
+		(property "Reference" "R10"
+			(at 215.9 14.224 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 215.646 16.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 18.288 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 16.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 215.9 16.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "692a7242-f023-4d9e-9088-08b08a21fdac")
+		)
+		(pin "2"
+			(uuid "0101fa39-9a14-458d-b020-09da99d8b64a")
+		)
+		(instances
+			(project "ArrayPCB"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -11398,6 +11549,52 @@
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 199.644 44.196)
+		(size 18.796 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f8f96ddc-1f73-4278-b1d9-bfc08b030094")
+		(property "Sheetname" "LED Drivers"
+			(at 199.644 43.4844 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LEDDriver.kicad_sch"
+			(at 199.644 61.2906 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ArrayPCB"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
+					(page "5")
 				)
 			)
 		)

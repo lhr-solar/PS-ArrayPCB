@@ -4769,7 +4769,7 @@
 				)
 				(uuid "bb270ae7-5c48-4a3d-bfcc-15d90cba6125")
 			)
-			(table_cell "14.96"
+			(table_cell "48.3\n"
 				(exclude_from_sim no)
 				(at 166.37 67.31 0)
 				(size 10.16 2.54)
@@ -4786,7 +4786,7 @@
 				)
 				(uuid "0d83e666-0207-4c50-9876-b30d7d9b99f8")
 			)
-			(table_cell "16.38\n"
+			(table_cell "52.9"
 				(exclude_from_sim no)
 				(at 176.53 67.31 0)
 				(size 8.89 2.54)
@@ -4803,7 +4803,7 @@
 				)
 				(uuid "9ec99d23-9695-4fee-9818-ba0cb597ac63")
 			)
-			(table_cell "17.84"
+			(table_cell "57.6"
 				(exclude_from_sim no)
 				(at 185.42 67.31 0)
 				(size 8.89 2.54)
@@ -4837,7 +4837,7 @@
 				)
 				(uuid "a2520d70-d03d-46ee-bbec-1737311ae36c")
 			)
-			(table_cell "16.39"
+			(table_cell "52.9"
 				(exclude_from_sim no)
 				(at 166.37 69.85 0)
 				(size 10.16 2.54)
@@ -4854,7 +4854,7 @@
 				)
 				(uuid "8b8205f6-5c9f-407a-b5b5-69d13eb85fb5")
 			)
-			(table_cell "17.92"
+			(table_cell "57.8"
 				(exclude_from_sim no)
 				(at 176.53 69.85 0)
 				(size 8.89 2.54)
@@ -4871,7 +4871,7 @@
 				)
 				(uuid "3ea915b5-fbfe-4f0a-914d-575394de6387")
 			)
-			(table_cell "19.47"
+			(table_cell "62.8"
 				(exclude_from_sim no)
 				(at 185.42 69.85 0)
 				(size 8.89 2.54)
@@ -4905,7 +4905,7 @@
 				)
 				(uuid "08de0d4c-6d6e-42ed-91b9-2d361b31a270")
 			)
-			(table_cell "7.32"
+			(table_cell "32.2"
 				(exclude_from_sim no)
 				(at 166.37 72.39 0)
 				(size 10.16 2.54)
@@ -4922,7 +4922,7 @@
 				)
 				(uuid "d73a8751-7549-4433-80e8-162f216db0d8")
 			)
-			(table_cell "8.26"
+			(table_cell "36.3"
 				(exclude_from_sim no)
 				(at 176.53 72.39 0)
 				(size 8.89 2.54)
@@ -4939,7 +4939,7 @@
 				)
 				(uuid "c333a5c9-13a0-47b1-afb3-70cfbf88d03d")
 			)
-			(table_cell "9.11"
+			(table_cell "40"
 				(exclude_from_sim no)
 				(at 185.42 72.39 0)
 				(size 8.89 2.54)
@@ -4973,7 +4973,7 @@
 				)
 				(uuid "623d9b45-2718-4b0b-a7dd-ca3a95f7582a")
 			)
-			(table_cell "8.27"
+			(table_cell "36.4"
 				(exclude_from_sim no)
 				(at 166.37 74.93 0)
 				(size 10.16 2.54)
@@ -4990,7 +4990,7 @@
 				)
 				(uuid "b49113f4-919e-41ce-8561-d02e3c487d58")
 			)
-			(table_cell "8.99"
+			(table_cell "39.5"
 				(exclude_from_sim no)
 				(at 176.53 74.93 0)
 				(size 8.89 2.54)
@@ -5007,7 +5007,7 @@
 				)
 				(uuid "c6f2abba-a3e5-484e-905f-5932e575b689")
 			)
-			(table_cell "9.74"
+			(table_cell "42.8"
 				(exclude_from_sim no)
 				(at 185.42 74.93 0)
 				(size 8.89 2.54)
@@ -5592,7 +5592,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c45fc8a-bcc4-4313-aeca-374a3cb5e0de")
-		(property "Reference" "R16"
+		(property "Reference" "R17"
 			(at 45.72 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5684,7 +5684,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1c4f383a-e92a-4c8a-9b2d-e8d86f1732c5"
-					(reference "R16")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -5701,7 +5701,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30175d18-769c-4cf5-98fe-c1abd5d1092e")
-		(property "Reference" "R21"
+		(property "Reference" "R22"
 			(at 137.668 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5791,7 +5791,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1c4f383a-e92a-4c8a-9b2d-e8d86f1732c5"
-					(reference "R21")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -5917,7 +5917,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f8c95be-4bec-4715-b67b-6a9afc6a3131")
-		(property "Reference" "R17"
+		(property "Reference" "R18"
 			(at 67.31 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6007,7 +6007,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1c4f383a-e92a-4c8a-9b2d-e8d86f1732c5"
-					(reference "R17")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -6723,7 +6723,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be94d869-90f2-4669-bef8-7f9b9e85a653")
-		(property "Reference" "R19"
+		(property "Reference" "R20"
 			(at 118.618 90.424 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6813,7 +6813,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1c4f383a-e92a-4c8a-9b2d-e8d86f1732c5"
-					(reference "R19")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -7049,7 +7049,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc50b215-6e88-4055-b18d-dec3d913aa62")
-		(property "Reference" "R18"
+		(property "Reference" "R19"
 			(at 118.11 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7141,7 +7141,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1c4f383a-e92a-4c8a-9b2d-e8d86f1732c5"
-					(reference "R18")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -7158,7 +7158,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f07653c5-8d88-4702-88df-582da9d44e81")
-		(property "Reference" "R20"
+		(property "Reference" "R21"
 			(at 137.16 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7248,7 +7248,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1c4f383a-e92a-4c8a-9b2d-e8d86f1732c5"
-					(reference "R20")
+					(reference "R21")
 					(unit 1)
 				)
 			)

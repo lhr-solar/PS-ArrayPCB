@@ -8110,7 +8110,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d691279a-78c3-4788-b414-c7cdb80048ff")
-		(property "Reference" "R22"
+		(property "Reference" "R29"
 			(at 37.846 30.988 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8172,7 +8172,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/3b2d8d74-6968-4a71-bfb3-75a8fe058d64"
-					(reference "R22")
+					(reference "R29")
 					(unit 1)
 				)
 			)
