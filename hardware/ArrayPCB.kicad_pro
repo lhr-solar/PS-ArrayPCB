@@ -429,7 +429,7 @@
         "uuid": "ed158f25-c3fc-41e1-adce-b1d4fe340b13"
       }
     ],
-    "used_designators": "#FLG1-8,R1-44,H1-4,J1-9,IC1-4,Y1,#PWR1-37,D1-13,RV1-2,Q1-5,L1-2,C1-35,FB1-2,SW1-2,U1-4,TP1-11",
+    "used_designators": "TP1-11,U1-4,SW1-2,FB1-2,C1-35,RV1-2,Q1-5,D1-13,#PWR1-47,Y1,J1-9,L1-2,R1-44,H1-4,IC1-4,#FLG1-8",
     "variants": []
   },
   "sheets": [
@@ -454,12 +454,56 @@
       "LED Drivers"
     ],
     [
-      "3b2d8d74-6968-4a71-bfb3-75a8fe058d64",
+      "77097ac3-4df2-42aa-8f50-d3ce45db9506",
+      "LED Drivers1"
+    ],
+    [
+      "1a566d12-5ebd-4fca-ae74-e4e43294229d",
+      "LED Drivers2"
+    ],
+    [
+      "e2e00235-852d-4c68-9aba-06b87c1f549b",
       "Display"
+    ],
+    [
+      "f8c9e7f0-9686-4283-b3be-4a7feb2a0553",
+      "LED Drivers3"
     ],
     [
       "9a86446e-b1c4-40e6-848c-ecf652eb876d",
       "USB_PD"
+    ],
+    [
+      "bb7295fd-31d7-4050-8f14-b0875b3c254f",
+      "LED Drivers4"
+    ],
+    [
+      "a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1",
+      "LED Drivers5"
+    ],
+    [
+      "2f6586c0-e453-444f-a3de-df2b36cb5f3f",
+      "LED Drivers6"
+    ],
+    [
+      "1e22b664-e6f4-4d09-94f4-cf6b0beb1d23",
+      "LED Drivers7"
+    ],
+    [
+      "61d82300-8586-4886-b9e8-cc77e3e46b14",
+      "Peripherals"
+    ],
+    [
+      "3ea09f7f-b12a-4b7e-b59b-0595e5ebc748",
+      "Thermocouple"
+    ],
+    [
+      "452c466c-d94e-4b3b-a3fb-e4d840226a13",
+      "TC_Channel0"
+    ],
+    [
+      "a0d699f7-c82c-496a-8e17-47c985658923",
+      "TC_Channel1"
     ]
   ],
   "text_variables": {},

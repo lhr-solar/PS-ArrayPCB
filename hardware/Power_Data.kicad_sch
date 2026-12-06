@@ -1182,7 +1182,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "030c5610-e42a-4f66-953f-8a84abf0d034")
-		(property "Reference" "J7"
+		(property "Reference" "J15"
 			(at 31.75 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1320,7 +1320,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "J7")
+					(reference "J15")
 					(unit 1)
 				)
 			)
