@@ -6401,7 +6401,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "adbd74cf-e28f-4fcb-b636-d956609f6a8d")
-		(property "Reference" "D5"
+		(property "Reference" "D6"
 			(at 133.604 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6513,7 +6513,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/e67dc3bb-1ffa-4087-8512-90018349b39c"
-					(reference "D5")
+					(reference "D6")
 					(unit 1)
 				)
 			)

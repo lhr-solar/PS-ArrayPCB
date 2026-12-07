@@ -527,7 +527,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "014f0bd6-6aec-43b2-9cca-0187a548c1f1")
-		(property "Reference" "TP8"
+		(property "Reference" "TP9"
 			(at 99.06 48.7679 0)
 			(hide yes)
 			(show_name no)
@@ -589,7 +589,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "TP8")
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -606,7 +606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ea18882-905d-4a1a-af5d-a13930d4ed44")
-		(property "Reference" "TP7"
+		(property "Reference" "TP8"
 			(at 62.23 23.3679 0)
 			(hide yes)
 			(show_name no)
@@ -668,7 +668,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "TP7")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -685,7 +685,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26e3487a-ba82-460c-ace2-f0d9cb42b426")
-		(property "Reference" "TP9"
+		(property "Reference" "TP10"
 			(at 102.87 23.3679 0)
 			(hide yes)
 			(show_name no)
@@ -747,7 +747,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "TP9")
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -764,7 +764,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31efda57-0163-4d69-ab84-395ca7e3f334")
-		(property "Reference" "TP10"
+		(property "Reference" "TP11"
 			(at 108.4579 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -826,7 +826,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "TP10")
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -843,7 +843,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ffd2126c-e6ac-41cd-8bc2-cb6fcd92967d")
-		(property "Reference" "TP6"
+		(property "Reference" "TP7"
 			(at 21.59 23.3679 0)
 			(hide yes)
 			(show_name no)
@@ -905,7 +905,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "TP6")
+					(reference "TP7")
 					(unit 1)
 				)
 			)

@@ -36186,7 +36186,7 @@
 	)
 	(text "BLUE"
 		(exclude_from_sim no)
-		(at 142.748 41.148 0)
+		(at 142.24 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36197,7 +36197,7 @@
 	)
 	(text "Power Source Filtering/Isolation"
 		(exclude_from_sim no)
-		(at 192.278 15.748 0)
+		(at 191.77 15.24 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -36208,7 +36208,7 @@
 	)
 	(text "Sys Memory\n(bootloader)"
 		(exclude_from_sim no)
-		(at 234.188 85.344 0)
+		(at 233.68 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36218,7 +36218,7 @@
 	)
 	(text "RED"
 		(exclude_from_sim no)
-		(at 142.24 43.688 0)
+		(at 142.24 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36229,7 +36229,7 @@
 	)
 	(text "Main Flash\n(user code)"
 		(exclude_from_sim no)
-		(at 234.188 100.33 0)
+		(at 233.68 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36239,7 +36239,7 @@
 	)
 	(text "VDDA Separation\n"
 		(exclude_from_sim no)
-		(at 249.428 41.91 0)
+		(at 248.92 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36260,7 +36260,7 @@
 	)
 	(text "GREEN"
 		(exclude_from_sim no)
-		(at 143.51 46.228 0)
+		(at 143.51 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36282,7 +36282,7 @@
 	)
 	(text "Conn\n"
 		(exclude_from_sim no)
-		(at 216.916 128.524 0)
+		(at 217.17 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36303,7 +36303,7 @@
 	)
 	(text "CLK\n"
 		(exclude_from_sim no)
-		(at 229.362 157.734 0)
+		(at 229.87 157.48 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -36313,7 +36313,7 @@
 	)
 	(text "RGB LED"
 		(exclude_from_sim no)
-		(at 245.11 124.968 0)
+		(at 245.11 124.46 0)
 		(effects
 			(font
 				(size 2.032 2.032)
@@ -36323,7 +36323,7 @@
 	)
 	(text "BOOT0 low -> Load into app\nBOOT0 high -> Load into bootloader"
 		(exclude_from_sim no)
-		(at 18.796 37.846 0)
+		(at 19.05 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36356,7 +36356,7 @@
 	)
 	(text "Place these decoupling caps as close as possible to their \nrespective leads."
 		(exclude_from_sim no)
-		(at 226.822 71.882 0)
+		(at 227.33 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36366,7 +36366,7 @@
 	)
 	(text "100 Pin MCU"
 		(exclude_from_sim no)
-		(at 136.652 24.13 0)
+		(at 137.16 24.13 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -36378,7 +36378,7 @@
 	)
 	(text "Use PA0, PA1, PA2 to PWM RGB LED\n(TIM2_CH1, TIM2_CH2, TIM2_CH3)"
 		(exclude_from_sim no)
-		(at 148.082 32.258 0)
+		(at 148.59 31.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36388,7 +36388,7 @@
 	)
 	(text "Reset BTN + Boot SW"
 		(exclude_from_sim no)
-		(at 189.611 77.724 0)
+		(at 189.23 77.47 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -36420,7 +36420,7 @@
 	)
 	(text "IO"
 		(exclude_from_sim no)
-		(at 229.362 160.274 0)
+		(at 229.87 160.02 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -36430,7 +36430,7 @@
 	)
 	(text "Pin Headers"
 		(exclude_from_sim no)
-		(at 218.948 163.068 0)
+		(at 218.44 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36440,7 +36440,7 @@
 	)
 	(text "*Place oscillator circuitry close to MCU"
 		(exclude_from_sim no)
-		(at 32.512 69.088 0)
+		(at 33.02 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36486,7 +36486,7 @@
 		(uuid "31a7d242-ad16-4447-80ea-d80a94b65319")
 	)
 	(junction
-		(at 261.874 92.71)
+		(at 261.62 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "389a9bd5-2a32-4ebf-a1da-ffebc1f2e408")
@@ -36588,7 +36588,7 @@
 		(uuid "98610469-3eff-4f3e-94e8-517f61a76621")
 	)
 	(junction
-		(at 252.984 92.71)
+		(at 252.73 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "99807e79-8832-40e4-a550-e567dcd3d67d")
@@ -36719,7 +36719,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.984 92.71) (xy 261.874 92.71)
+			(xy 252.73 92.71) (xy 261.62 92.71)
 		)
 		(stroke
 			(width 0)
@@ -36849,7 +36849,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.984 92.71) (xy 252.984 93.98)
+			(xy 252.73 92.71) (xy 252.73 93.98)
 		)
 		(stroke
 			(width 0)
@@ -36919,7 +36919,7 @@
 	)
 	(wire
 		(pts
-			(xy 263.144 102.87) (xy 264.414 104.14)
+			(xy 262.89 102.87) (xy 264.16 104.14)
 		)
 		(stroke
 			(width 0)
@@ -36939,7 +36939,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 95.25) (xy 240.284 95.25)
+			(xy 227.33 95.25) (xy 240.03 95.25)
 		)
 		(stroke
 			(width 0)
@@ -36989,7 +36989,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.874 92.71) (xy 263.144 93.98)
+			(xy 261.62 92.71) (xy 262.89 93.98)
 		)
 		(stroke
 			(width 0)
@@ -37029,7 +37029,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.444 92.71) (xy 252.984 92.71)
+			(xy 250.19 92.71) (xy 252.73 92.71)
 		)
 		(stroke
 			(width 0)
@@ -37039,7 +37039,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.6688 9.7157) (xy 0.1588 9.7157)
+			(xy 16.51 10.16) (xy 0 10.16)
 		)
 		(stroke
 			(width 0)
@@ -37159,7 +37159,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.6688 7.1757) (xy 0.1588 7.1757)
+			(xy 16.51 7.62) (xy 0 7.62)
 		)
 		(stroke
 			(width 0)
@@ -37319,7 +37319,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.304 111.76) (xy 274.574 110.49)
+			(xy 273.05 111.76) (xy 274.32 110.49)
 		)
 		(stroke
 			(width 0)
@@ -37399,7 +37399,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 90.17) (xy 240.284 90.17)
+			(xy 227.33 90.17) (xy 240.03 90.17)
 		)
 		(stroke
 			(width 0)
@@ -37409,7 +37409,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.984 103.632) (xy 253.746 104.394)
+			(xy 252.73 104.14) (xy 254 104.14)
 		)
 		(stroke
 			(width 0)
@@ -37429,7 +37429,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.304 92.71) (xy 274.574 93.98)
+			(xy 273.05 92.71) (xy 274.32 93.98)
 		)
 		(stroke
 			(width 0)
@@ -37579,7 +37579,7 @@
 	)
 	(wire
 		(pts
-			(xy 263.144 101.6) (xy 263.144 102.87)
+			(xy 262.89 101.6) (xy 262.89 102.87)
 		)
 		(stroke
 			(width 0)
@@ -37659,7 +37659,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.6688 2.0957) (xy 0.1588 2.0957)
+			(xy 16.51 2.54) (xy 0 2.54)
 		)
 		(stroke
 			(width 0)
@@ -37709,7 +37709,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.6688 12.2557) (xy 0.1588 12.2557)
+			(xy 16.51 12.7) (xy 0 12.7)
 		)
 		(stroke
 			(width 0)
@@ -37759,7 +37759,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.984 101.6) (xy 252.984 103.632)
+			(xy 252.73 101.6) (xy 252.73 104.14)
 		)
 		(stroke
 			(width 0)
@@ -37799,7 +37799,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.6688 4.6357) (xy 0.1588 4.6357)
+			(xy 16.51 5.08) (xy 0 5.08)
 		)
 		(stroke
 			(width 0)
@@ -37849,7 +37849,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.574 109.22) (xy 274.574 110.49)
+			(xy 274.32 109.22) (xy 274.32 110.49)
 		)
 		(stroke
 			(width 0)
@@ -37939,7 +37939,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.874 92.71) (xy 273.304 92.71)
+			(xy 261.62 92.71) (xy 273.05 92.71)
 		)
 		(stroke
 			(width 0)
@@ -37959,7 +37959,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 31.75) (xy 179.07 33.655)
+			(xy 179.07 31.75) (xy 179.07 34.29)
 		)
 		(stroke
 			(width 0)
@@ -40741,7 +40741,7 @@
 		(uuid "1a7b358f-674d-433a-a9d9-86400b52d8aa")
 	)
 	(label "Pelter1 ISENSE"
-		(at 0.1588 12.2557 0)
+		(at 0 12.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40761,7 +40761,7 @@
 		(uuid "8684b46a-a3f4-4f46-b366-53be39d294d5")
 	)
 	(label "Pelter1-"
-		(at 0.1588 4.6357 0)
+		(at 0 5.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40771,7 +40771,7 @@
 		(uuid "87dbcd5a-a63e-4d6f-a048-ba7633c87d0e")
 	)
 	(label "Pelter1 PWM"
-		(at 0.1588 9.7157 0)
+		(at 0 10.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40781,7 +40781,7 @@
 		(uuid "88060631-0014-47bc-b0f6-102daa9a8034")
 	)
 	(label "Pelter1 EN"
-		(at 0.1588 7.1757 0)
+		(at 0 7.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40801,7 +40801,7 @@
 		(uuid "ad0afda0-fafd-46fb-9dcd-1b9fe1ae0181")
 	)
 	(label "Pelter1+"
-		(at 0.1588 2.0957 0)
+		(at 0 2.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41499,7 +41499,7 @@
 	)
 	(hierarchical_label "BOOT0"
 		(shape input)
-		(at 264.414 104.14 0)
+		(at 264.16 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41565,7 +41565,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 179.07 33.655 270)
+		(at 179.07 34.29 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41950,7 +41950,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 253.746 104.394 0)
+		(at 254 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41961,7 +41961,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 273.304 111.76 180)
+		(at 273.05 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42146,7 +42146,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19e1e812-f194-42ec-935a-18332a0de50b")
-		(property "Reference" "R91"
+		(property "Reference" "R92"
 			(at 198.755 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42248,7 +42248,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R91")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -42256,7 +42256,7 @@
 	)
 	(symbol
 		(lib_id "lhrs_misc:Blue_LED")
-		(at 274.574 97.79 90)
+		(at 274.32 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42266,8 +42266,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4bea81a7-5bd3-4857-9b99-e70c4b22001b")
-		(property "Reference" "D38"
-			(at 278.384 98.1074 90)
+		(property "Reference" "D39"
+			(at 278.13 98.1074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42278,7 +42278,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 278.384 100.6474 90)
+			(at 278.13 100.6474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42289,7 +42289,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 274.574 97.79 0)
+			(at 274.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42300,7 +42300,7 @@
 			)
 		)
 		(property "Datasheet" "kicad-embed://Blue LED.pdf"
-			(at 274.574 97.79 0)
+			(at 274.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42311,7 +42311,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 274.574 97.79 0)
+			(at 274.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42322,7 +42322,7 @@
 			)
 		)
 		(property "LCSC P/N" "C125103"
-			(at 274.574 97.79 0)
+			(at 274.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42333,7 +42333,7 @@
 			)
 		)
 		(property "P/N" "LTST-C193TBKT-5A"
-			(at 274.574 97.79 0)
+			(at 274.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42358,7 +42358,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "D38")
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -42475,7 +42475,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 274.574 105.41 0)
+		(at 274.32 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42484,8 +42484,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57abd0e1-9bbc-41b3-845f-2dbbebecbabc")
-		(property "Reference" "R98"
-			(at 276.352 105.156 0)
+		(property "Reference" "R99"
+			(at 276.098 105.156 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42496,7 +42496,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 276.352 107.696 0)
+			(at 276.098 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42507,7 +42507,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 272.796 105.41 90)
+			(at 272.542 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42518,7 +42518,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 274.574 105.41 0)
+			(at 274.32 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42529,7 +42529,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 274.574 105.41 0)
+			(at 274.32 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42540,7 +42540,7 @@
 			)
 		)
 		(property "LCSC P/N" "C21190"
-			(at 274.574 105.41 0)
+			(at 274.32 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42551,7 +42551,7 @@
 			)
 		)
 		(property "P/N" "CRCW06031K00FKEI "
-			(at 274.574 105.41 0)
+			(at 274.32 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42576,7 +42576,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R98")
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -43293,7 +43293,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 245.364 92.71 0)
+		(at 245.11 92.71 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -43304,7 +43304,7 @@
 		(dnp no)
 		(uuid "9af7a5a2-a228-406f-aee4-4e81d6807454")
 		(property "Reference" "SW5"
-			(at 251.206 89.662 0)
+			(at 250.952 89.662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43314,7 +43314,7 @@
 			)
 		)
 		(property "Value" "SW_SPDT"
-			(at 251.206 87.122 0)
+			(at 250.952 87.122 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43324,7 +43324,7 @@
 			)
 		)
 		(property "Footprint" "LHRS_Special:BootSW"
-			(at 245.364 92.71 0)
+			(at 245.11 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43335,7 +43335,7 @@
 			)
 		)
 		(property "Datasheet" "kicad-embed://BootSW.pdf"
-			(at 245.364 100.33 0)
+			(at 245.11 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43346,7 +43346,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 245.364 92.71 0)
+			(at 245.11 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43357,7 +43357,7 @@
 			)
 		)
 		(property "Vf" ""
-			(at 245.364 92.71 0)
+			(at 245.11 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43368,7 +43368,7 @@
 			)
 		)
 		(property "P/N" "450406020024"
-			(at 245.364 92.71 0)
+			(at 245.11 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43379,7 +43379,7 @@
 			)
 		)
 		(property "LCSC P/N" "-"
-			(at 245.364 92.71 0)
+			(at 245.11 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43425,7 +43425,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abfb2b59-8ae0-4b43-83bd-e1ddf359ac2e")
-		(property "Reference" "R93"
+		(property "Reference" "R94"
 			(at 201.93 150.495 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43515,7 +43515,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R93")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -43630,7 +43630,7 @@
 	)
 	(symbol
 		(lib_id "lhrs_misc:Boot_TVS")
-		(at 252.984 97.79 90)
+		(at 252.73 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43640,8 +43640,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6906a62-0eac-4e8a-815c-8c8eed7593a6")
-		(property "Reference" "D36"
-			(at 255.524 96.5199 90)
+		(property "Reference" "D37"
+			(at 255.27 96.5199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43652,7 +43652,7 @@
 			)
 		)
 		(property "Value" "TVS"
-			(at 255.524 99.0599 90)
+			(at 255.27 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43663,7 +43663,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 252.984 97.79 0)
+			(at 252.73 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43674,7 +43674,7 @@
 			)
 		)
 		(property "Datasheet" "kicad-embed://TVS.pdf"
-			(at 252.984 97.79 0)
+			(at 252.73 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43685,7 +43685,7 @@
 			)
 		)
 		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 252.984 97.79 0)
+			(at 252.73 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43696,7 +43696,7 @@
 			)
 		)
 		(property "P/N" "PESD15VL1BA"
-			(at 252.984 97.79 0)
+			(at 252.73 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43707,7 +43707,7 @@
 			)
 		)
 		(property "LCSC P/N" "C725495"
-			(at 252.984 97.79 0)
+			(at 252.73 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43732,7 +43732,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "D36")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -43983,7 +43983,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c435a75b-eb37-4bbf-be69-fc4d2a2fa92e")
-		(property "Reference" "D37"
+		(property "Reference" "D38"
 			(at 267.97 138.4299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44088,7 +44088,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "D37")
+					(reference "D38")
 					(unit 1)
 				)
 			)
@@ -44325,7 +44325,6 @@
 	(symbol
 		(lib_id "lhrs_special:STM32G473VET6")
 		(at 88.9 102.87 0)
-		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -44335,7 +44334,7 @@
 		(dnp no)
 		(uuid "ccf56e76-8298-42aa-8165-f860cadd7b2c")
 		(property "Reference" "U3"
-			(at 89.154 102.87 0)
+			(at 88.646 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44346,7 +44345,7 @@
 			)
 		)
 		(property "Value" "STM32G473VETx"
-			(at 95.504 106.172 0)
+			(at 82.296 106.172 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44357,7 +44356,7 @@
 			)
 		)
 		(property "Footprint" "LHRS_Special:100PinMCU"
-			(at 106.68 168.91 0)
+			(at 71.12 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44967,7 +44966,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc6f8976-4e74-4560-bfd0-d452dc3e4a6b")
-		(property "Reference" "R95"
+		(property "Reference" "R96"
 			(at 257.048 150.876 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45059,7 +45058,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R95")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -45423,7 +45422,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e8f10503-793c-4644-89f1-e1a641d3914a")
-		(property "Reference" "R94"
+		(property "Reference" "R95"
 			(at 249.428 150.876 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45515,7 +45514,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R94")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -45523,7 +45522,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 263.144 97.79 180)
+		(at 262.89 97.79 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -45533,7 +45532,7 @@
 		(dnp no)
 		(uuid "eb332322-d042-4210-ad02-dcb906cc61f1")
 		(property "Reference" "R97"
-			(at 265.049 96.5199 0)
+			(at 264.795 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45544,7 +45543,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 265.049 99.0599 0)
+			(at 264.795 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45555,7 +45554,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 264.922 97.79 90)
+			(at 264.668 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45566,7 +45565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 263.144 97.79 0)
+			(at 262.89 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45577,7 +45576,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 263.144 97.79 0)
+			(at 262.89 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45588,7 +45587,7 @@
 			)
 		)
 		(property "Vf" ""
-			(at 263.144 97.79 0)
+			(at 262.89 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45598,7 +45597,7 @@
 			)
 		)
 		(property "P/N" "CRCW060310K0FKEI "
-			(at 263.144 97.79 0)
+			(at 262.89 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45609,7 +45608,7 @@
 			)
 		)
 		(property "LCSC P/N" "C25804"
-			(at 263.144 97.79 0)
+			(at 262.89 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45651,7 +45650,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec651744-78c1-40d8-a4ad-f60bf9248851")
-		(property "Reference" "R96"
+		(property "Reference" "R98"
 			(at 264.668 150.876 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45743,7 +45742,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R96")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -45762,7 +45761,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f21b7ce7-6161-4f64-83ca-e2a63ee707d5")
-		(property "Reference" "R92"
+		(property "Reference" "R93"
 			(at 201.93 139.065 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45852,7 +45851,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R92")
+					(reference "R93")
 					(unit 1)
 				)
 			)
