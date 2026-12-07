@@ -379,12 +379,108 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser P/N",
+          "name": "Mouser P/N",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Old LCSC P/N",
+          "name": "Old LCSC P/N",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Old P/N",
+          "name": "Old P/N",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "P/N",
+          "name": "P/N",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Vf",
+          "name": "Vf",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC P/N",
+          "name": "LCSC P/N",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet Embed",
+          "name": "Datasheet Embed",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -429,7 +525,7 @@
         "uuid": "ed158f25-c3fc-41e1-adce-b1d4fe340b13"
       }
     ],
-    "used_designators": "TP1-11,U1-4,SW1-2,FB1-2,C1-35,RV1-2,Q1-5,D1-13,#PWR1-47,Y1,J1-9,L1-2,R1-44,H1-4,IC1-4,#FLG1-8",
+    "used_designators": "Reset1,#FLG1-8,IC1-16,H1-4,R1-104,L1-21,J1-20,Y1,#PWR1-47,D1-31,RV1-2,Q1-5,FB1-2,C1-153,SW1-2,U1-5,TP1-15",
     "variants": []
   },
   "sheets": [
@@ -438,8 +534,8 @@
       "ArrayPCB"
     ],
     [
-      "28b86cce-2473-44e8-8ac3-fe72bb7e3b31",
-      "20-12V Buck"
+      "e67dc3bb-1ffa-4087-8512-90018349b39c",
+      "LDO"
     ],
     [
       "bd977374-2ad2-44f8-bd92-47e5cb828f7d",
@@ -451,15 +547,15 @@
     ],
     [
       "f8f96ddc-1f73-4278-b1d9-bfc08b030094",
-      "LED Drivers"
-    ],
-    [
-      "77097ac3-4df2-42aa-8f50-d3ce45db9506",
       "LED Drivers1"
     ],
     [
-      "1a566d12-5ebd-4fca-ae74-e4e43294229d",
+      "77097ac3-4df2-42aa-8f50-d3ce45db9506",
       "LED Drivers2"
+    ],
+    [
+      "1a566d12-5ebd-4fca-ae74-e4e43294229d",
+      "LED Drivers3"
     ],
     [
       "e2e00235-852d-4c68-9aba-06b87c1f549b",
@@ -467,27 +563,27 @@
     ],
     [
       "f8c9e7f0-9686-4283-b3be-4a7feb2a0553",
-      "LED Drivers3"
-    ],
-    [
-      "9a86446e-b1c4-40e6-848c-ecf652eb876d",
-      "USB_PD"
-    ],
-    [
-      "bb7295fd-31d7-4050-8f14-b0875b3c254f",
       "LED Drivers4"
     ],
     [
-      "a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1",
+      "869854c2-d979-4723-aaa5-f9ab3ca0f8dd",
+      "PeltierDriver1"
+    ],
+    [
+      "bb7295fd-31d7-4050-8f14-b0875b3c254f",
       "LED Drivers5"
     ],
     [
-      "2f6586c0-e453-444f-a3de-df2b36cb5f3f",
+      "a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1",
       "LED Drivers6"
     ],
     [
-      "1e22b664-e6f4-4d09-94f4-cf6b0beb1d23",
+      "2f6586c0-e453-444f-a3de-df2b36cb5f3f",
       "LED Drivers7"
+    ],
+    [
+      "1e22b664-e6f4-4d09-94f4-cf6b0beb1d23",
+      "LED Drivers8"
     ],
     [
       "61d82300-8586-4886-b9e8-cc77e3e46b14",
@@ -504,6 +600,46 @@
     [
       "a0d699f7-c82c-496a-8e17-47c985658923",
       "TC_Channel1"
+    ],
+    [
+      "96b564b6-90d6-4835-b5d5-ed4226a5ad9c",
+      "100PinMCU"
+    ],
+    [
+      "8b19f54a-acf3-4c4a-a780-bf349312fb82",
+      "PowerProtectionLV"
+    ],
+    [
+      "a8cc085c-10a9-4303-b727-0973effb92ad",
+      "12VBuck"
+    ],
+    [
+      "fd698512-9763-4ad0-9f1a-57aed2c6bce5",
+      "PeltierDriver2"
+    ],
+    [
+      "04c84b7d-ce93-4f17-9331-c78a878f3bb4",
+      "Power_Mux"
+    ],
+    [
+      "9d24276a-badd-4f20-b108-b3d78bbd636d",
+      "USB-C_Connector"
+    ],
+    [
+      "4c63599e-530b-4d6f-af05-ebfc32e3a688",
+      "PeltierDriver3"
+    ],
+    [
+      "10184889-df04-43c2-a03f-43d445f8ad60",
+      "PeltierDriver4"
+    ],
+    [
+      "2d21177d-7d0e-46c8-9c3f-cd169dc7f80c",
+      "PeltierDriver5"
+    ],
+    [
+      "64b4db4e-4d78-44d2-bd59-95065144ed76",
+      "PeltierDriver6"
     ]
   ],
   "text_variables": {},

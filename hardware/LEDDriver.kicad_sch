@@ -9784,7 +9784,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "036a91f8-f06a-429a-8723-22e68ff92fc5")
-		(property "Reference" "C20"
+		(property "Reference" "C11"
 			(at 108.204 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9848,35 +9848,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "C34")
+					(reference "C25")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "C78")
+					(reference "C68")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "C71")
+					(reference "C61")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "C27")
+					(reference "C18")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "C64")
+					(reference "C54")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "C57")
+					(reference "C47")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "C41")
+					(reference "C32")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "C20")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -9894,7 +9894,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05bf4c92-6aed-4ac0-b9b1-b5316d0d9526")
-		(property "Reference" "L2"
+		(property "Reference" "L1"
 			(at 90.17 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9956,35 +9956,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "L4")
-					(unit 1)
-				)
-				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "L9")
-					(unit 1)
-				)
-				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "L8")
-					(unit 1)
-				)
-				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
 					(reference "L3")
 					(unit 1)
 				)
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
+					(reference "L10")
+					(unit 1)
+				)
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
+					(reference "L9")
+					(unit 1)
+				)
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
+					(reference "L2")
+					(unit 1)
+				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "L7")
+					(reference "L8")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "L6")
+					(reference "L7")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "L5")
+					(reference "L4")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "L2")
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -10002,7 +10002,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "225104d2-d40b-4b63-8bb2-696b07e06677")
-		(property "Reference" "IC3"
+		(property "Reference" "IC2"
 			(at 152.4 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10153,35 +10153,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "IC5")
-					(unit 1)
-				)
-				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "IC11")
-					(unit 1)
-				)
-				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "IC10")
-					(unit 1)
-				)
-				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
 					(reference "IC4")
 					(unit 1)
 				)
-				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
+					(reference "IC10")
+					(unit 1)
+				)
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
 					(reference "IC9")
 					(unit 1)
 				)
-				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
+					(reference "IC3")
+					(unit 1)
+				)
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
 					(reference "IC8")
 					(unit 1)
 				)
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
+					(reference "IC7")
+					(unit 1)
+				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "IC6")
+					(reference "IC5")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "IC3")
+					(reference "IC2")
 					(unit 1)
 				)
 			)
@@ -10198,7 +10198,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3051ac30-9416-4329-958c-60fe6e87c513")
-		(property "Reference" "R25"
+		(property "Reference" "R14"
 			(at 155.956 77.724 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10260,35 +10260,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "R37")
+					(reference "R26")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "R82")
+					(reference "R58")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "R76")
+					(reference "R52")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "R31")
+					(reference "R20")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "R70")
+					(reference "R46")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "R64")
+					(reference "R40")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "R43")
+					(reference "R32")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "R25")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -10305,7 +10305,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c6cc222-7935-4bff-9574-dc8f5ee29d0c")
-		(property "Reference" "R28"
+		(property "Reference" "R17"
 			(at 228.346 39.624 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10367,35 +10367,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "R40")
+					(reference "R29")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "R85")
+					(reference "R61")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "R79")
+					(reference "R55")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "R34")
+					(reference "R23")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "R73")
+					(reference "R49")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "R67")
+					(reference "R43")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "R46")
+					(reference "R35")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "R28")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -10412,7 +10412,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e1c085f-eeb0-4dce-9d1f-b4e036b2c2e3")
-		(property "Reference" "C25"
+		(property "Reference" "C16"
 			(at 222.25 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10476,35 +10476,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "C39")
+					(reference "C30")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "C83")
+					(reference "C73")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "C76")
+					(reference "C66")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "C32")
+					(reference "C23")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "C69")
+					(reference "C59")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "C62")
+					(reference "C52")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "C46")
+					(reference "C37")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "C25")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -10589,11 +10589,11 @@
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "D26")
+					(reference "D22")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "D24")
+					(reference "D20")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
@@ -10601,11 +10601,11 @@
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "D22")
+					(reference "D18")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "D20")
+					(reference "D16")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
@@ -10630,7 +10630,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4871b5e3-5959-4208-8e9c-2c088adb8da6")
-		(property "Reference" "R26"
+		(property "Reference" "R15"
 			(at 179.324 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10694,35 +10694,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "R38")
+					(reference "R27")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "R83")
+					(reference "R59")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "R77")
+					(reference "R53")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "R32")
+					(reference "R21")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "R71")
+					(reference "R47")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "R65")
+					(reference "R41")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "R44")
+					(reference "R33")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "R26")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -10739,7 +10739,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d295533-6318-467d-83a6-059f64da18a5")
-		(property "Reference" "C19"
+		(property "Reference" "C10"
 			(at 84.074 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10803,35 +10803,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "C33")
+					(reference "C24")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "C77")
+					(reference "C67")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "C70")
+					(reference "C60")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "C26")
+					(reference "C17")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "C63")
+					(reference "C53")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "C56")
+					(reference "C46")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "C40")
+					(reference "C31")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "C19")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -10848,7 +10848,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6cb7d0bf-ede5-4fb0-9b58-e9a722b36517")
-		(property "Reference" "C21"
+		(property "Reference" "C12"
 			(at 118.364 48.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10912,35 +10912,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "C35")
+					(reference "C26")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "C79")
+					(reference "C69")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "C72")
+					(reference "C62")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "C28")
+					(reference "C19")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "C65")
+					(reference "C55")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "C58")
+					(reference "C48")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "C42")
+					(reference "C33")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "C21")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -11046,11 +11046,11 @@
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "D27")
+					(reference "D23")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "D25")
+					(reference "D21")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
@@ -11058,11 +11058,11 @@
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "D23")
+					(reference "D19")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "D21")
+					(reference "D17")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
@@ -11088,7 +11088,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c7b5ab7-6081-4ac7-9e82-e2dd938ab09e")
-		(property "Reference" "C24"
+		(property "Reference" "C15"
 			(at 201.93 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11152,35 +11152,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "C38")
+					(reference "C29")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "C82")
+					(reference "C72")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "C75")
+					(reference "C65")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "C31")
+					(reference "C22")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "C68")
+					(reference "C58")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "C61")
+					(reference "C51")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "C45")
+					(reference "C36")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "C24")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -11197,7 +11197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89c9bac5-d982-44f9-b7bd-b765b047f57c")
-		(property "Reference" "R27"
+		(property "Reference" "R16"
 			(at 215.9 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11261,35 +11261,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "R39")
+					(reference "R28")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "R84")
+					(reference "R60")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "R78")
+					(reference "R54")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "R33")
+					(reference "R22")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "R72")
+					(reference "R48")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "R66")
+					(reference "R42")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "R45")
+					(reference "R34")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "R27")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -11306,7 +11306,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a53a920e-03f3-447a-a224-b18240cc6474")
-		(property "Reference" "C22"
+		(property "Reference" "C13"
 			(at 129.794 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11370,35 +11370,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "C36")
+					(reference "C27")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "C80")
+					(reference "C70")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "C73")
+					(reference "C63")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "C29")
+					(reference "C20")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "C66")
+					(reference "C56")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "C59")
+					(reference "C49")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "C43")
+					(reference "C34")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "C22")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -11416,7 +11416,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6c05929-2049-4127-9d6d-8d3a8816096c")
-		(property "Reference" "C23"
+		(property "Reference" "C14"
 			(at 191.77 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11480,35 +11480,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "C37")
+					(reference "C28")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "C81")
+					(reference "C71")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "C74")
+					(reference "C64")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "C30")
+					(reference "C21")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "C67")
+					(reference "C57")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "C60")
+					(reference "C50")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "C44")
+					(reference "C35")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "C23")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -11525,7 +11525,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7d40b29-5021-42d7-861a-3616d3322242")
-		(property "Reference" "R23"
+		(property "Reference" "R12"
 			(at 82.804 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11589,35 +11589,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "R35")
+					(reference "R24")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "R80")
+					(reference "R56")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "R74")
+					(reference "R50")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "R29")
+					(reference "R18")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "R68")
+					(reference "R44")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "R62")
+					(reference "R38")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "R41")
+					(reference "R30")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "R23")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -11634,7 +11634,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e311501e-f403-45fa-8d1b-fd2dfcd0f60e")
-		(property "Reference" "R24"
+		(property "Reference" "R13"
 			(at 148.844 84.074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11696,35 +11696,35 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1a566d12-5ebd-4fca-ae74-e4e43294229d"
-					(reference "R36")
+					(reference "R25")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/1e22b664-e6f4-4d09-94f4-cf6b0beb1d23"
-					(reference "R81")
+					(reference "R57")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/2f6586c0-e453-444f-a3de-df2b36cb5f3f"
-					(reference "R75")
+					(reference "R51")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/77097ac3-4df2-42aa-8f50-d3ce45db9506"
-					(reference "R30")
+					(reference "R19")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/a83d686b-d5f1-46c0-a8aa-c3d02cd2e6a1"
-					(reference "R69")
+					(reference "R45")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
-					(reference "R63")
+					(reference "R39")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8c9e7f0-9686-4283-b3be-4a7feb2a0553"
-					(reference "R42")
+					(reference "R31")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/f8f96ddc-1f73-4278-b1d9-bfc08b030094"
-					(reference "R24")
+					(reference "R13")
 					(unit 1)
 				)
 			)
