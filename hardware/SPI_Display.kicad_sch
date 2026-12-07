@@ -7861,7 +7861,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3834259c-c49e-4d60-b51c-1ce2f087cec3")
-		(property "Reference" "J15"
+		(property "Reference" "J22"
 			(at 34.29 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7941,7 +7941,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/e2e00235-852d-4c68-9aba-06b87c1f549b"
-					(reference "J15")
+					(reference "J22")
 					(unit 1)
 				)
 			)
