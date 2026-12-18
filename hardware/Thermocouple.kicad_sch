@@ -2881,17 +2881,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C55347"
-			(at 119.38 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "4"
 			(uuid "63fcb604-bc38-4e22-a330-8a1b7cd17c70")
 		)
@@ -3018,7 +3007,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62360416-10a8-4a95-9fb3-7815a89979a4")
-		(property "Reference" "R83"
+		(property "Reference" "R79"
 			(at 139.7 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3082,17 +3071,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C25804"
-			(at 135.89 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "4974d1ef-04cf-420a-99fe-c171d55e8b99")
 		)
@@ -3102,7 +3080,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/3ea09f7f-b12a-4b7e-b59b-0595e5ebc748"
-					(reference "R83")
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -3173,28 +3151,6 @@
 			)
 		)
 		(property "P/N" "CC0603KRX7R9BB105"
-			(at 133.35 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC P/N" "C15849"
-			(at 133.35 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser P/N" "CC0603KRX7R9BB105"
 			(at 133.35 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3295,28 +3251,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C1591"
-			(at 123.19 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser P/N" "CL10B104KB8NNNC"
-			(at 123.19 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "3d794a7d-586f-469f-8a75-7cb93ea6462b")
 		)
@@ -3397,17 +3331,6 @@
 			)
 		)
 		(property "P/N" "D5V0P4UR6SO-7"
-			(at 64.77 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" "621-D5V0P4UR6SO-7"
 			(at 64.77 81.28 0)
 			(hide yes)
 			(show_name no)

@@ -5262,7 +5262,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03fbb6c3-15d6-4535-82c3-c84cadec759c")
-		(property "Reference" "D41"
+		(property "Reference" "D38"
 			(at 40.64 82.296 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5328,17 +5328,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C183490"
-			(at 43.18 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "7d02ff4d-a800-4020-aa3d-66b049830cab")
 		)
@@ -5354,7 +5343,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "D41")
+					(reference "D38")
 					(unit 1)
 				)
 			)
@@ -5373,7 +5362,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "042b9804-47b9-407a-87bf-5006a6aed699")
-		(property "Reference" "C102"
+		(property "Reference" "C88"
 			(at 57.785 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5439,17 +5428,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C107083"
-			(at 54.61 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "e6ec2750-611c-4978-b4e3-4c8b3d1a6a71")
 		)
@@ -5465,7 +5443,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "C102")
+					(reference "C88")
 					(unit 1)
 				)
 			)
@@ -5482,7 +5460,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "199aa610-9666-48a9-b1cc-4d7400331b7d")
-		(property "Reference" "D40"
+		(property "Reference" "D37"
 			(at 22.606 49.276 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5548,17 +5526,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C669039"
-			(at 26.67 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "4cd193c0-c10e-4f8e-a4a4-73c6fde8eaa4")
 		)
@@ -5574,7 +5541,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "D40")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -5592,7 +5559,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c45fc8a-bcc4-4313-aeca-374a3cb5e0de")
-		(property "Reference" "R100"
+		(property "Reference" "R88"
 			(at 45.72 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5658,17 +5625,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C25804"
-			(at 43.18 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "b7c3b8b5-cbf5-4fa5-811a-dc531978d7a7")
 		)
@@ -5684,7 +5640,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "R100")
+					(reference "R88")
 					(unit 1)
 				)
 			)
@@ -5701,7 +5657,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30175d18-769c-4cf5-98fe-c1abd5d1092e")
-		(property "Reference" "R105"
+		(property "Reference" "R93"
 			(at 137.668 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5765,17 +5721,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C843918"
-			(at 139.7 90.17 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "7e57423b-4702-470b-bcd8-4db62b0918d3")
 		)
@@ -5791,7 +5736,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "R105")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -5808,7 +5753,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "554c6273-4c35-418e-b9d9-5d7b3feeab64")
-		(property "Reference" "C100"
+		(property "Reference" "C86"
 			(at 38.1 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5874,17 +5819,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C1591"
-			(at 34.29 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "5c47b456-ab13-454c-8204-d028bbdd6949")
 		)
@@ -5900,7 +5834,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "C100")
+					(reference "C86")
 					(unit 1)
 				)
 			)
@@ -5917,7 +5851,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f8c95be-4bec-4715-b67b-6a9afc6a3131")
-		(property "Reference" "R101"
+		(property "Reference" "R89"
 			(at 67.31 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5981,17 +5915,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C2074308"
-			(at 67.31 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "9111c358-2dea-4039-ab9b-bd8826055118")
 		)
@@ -6007,7 +5930,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "R101")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -6079,30 +6002,7 @@
 				)
 			)
 		)
-		(property "Height" "1.1"
-			(at 87.63 472.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
 		(property "P/N" "LM74502DDFR"
-			(at 58.42 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC P/N" "C3236215"
 			(at 58.42 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -6227,17 +6127,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C20443035"
-			(at 55.88 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "5"
 			(uuid "4b98cea2-7461-40e8-82ef-9693bb819fe2")
 		)
@@ -6279,7 +6168,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ad8d2ea-210c-4b9b-a887-7ae5ea15f9b5")
-		(property "Reference" "C105"
+		(property "Reference" "C91"
 			(at 113.284 89.154 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6345,17 +6234,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C1591"
-			(at 110.49 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "895e779b-ef52-4051-a908-67797d19d382")
 		)
@@ -6371,7 +6249,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "C105")
+					(reference "C91")
 					(unit 1)
 				)
 			)
@@ -6388,7 +6266,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b1ddc4f-24aa-46be-8d1e-e07bf585137f")
-		(property "Reference" "C103"
+		(property "Reference" "C89"
 			(at 54.864 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6454,17 +6332,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C100042"
-			(at 60.96 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "816aa9b1-27e4-4872-93e3-95afb7ebca4b")
 		)
@@ -6480,7 +6347,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "C103")
+					(reference "C89")
 					(unit 1)
 				)
 			)
@@ -6497,7 +6364,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4deae88-7df1-4411-8ab3-b2332c17194a")
-		(property "Reference" "C104"
+		(property "Reference" "C90"
 			(at 112.395 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6563,17 +6430,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C440198"
-			(at 109.22 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "6d918cc5-c8d5-43c2-8338-ae65813ec49e")
 		)
@@ -6589,7 +6445,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "C104")
+					(reference "C90")
 					(unit 1)
 				)
 			)
@@ -6671,17 +6527,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C20443035"
-			(at 93.98 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "5"
 			(uuid "6cd9f245-5d90-4881-95ac-9f6e7c179bfa")
 		)
@@ -6723,7 +6568,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be94d869-90f2-4669-bef8-7f9b9e85a653")
-		(property "Reference" "R103"
+		(property "Reference" "R91"
 			(at 118.618 90.424 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6787,17 +6632,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C862286"
-			(at 120.65 90.17 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "751598e8-89a0-4294-bcf4-3da7afe3c3a7")
 		)
@@ -6813,7 +6647,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "R103")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -6831,7 +6665,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c99346f3-cf25-4b2b-b50c-e7e063bd40c1")
-		(property "Reference" "C101"
+		(property "Reference" "C87"
 			(at 31.75 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6897,17 +6731,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C559769"
-			(at 35.56 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "c25b94cb-e033-4c0d-8a3c-c233e6cf28fe")
 		)
@@ -6923,7 +6746,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "C101")
+					(reference "C87")
 					(unit 1)
 				)
 			)
@@ -6940,7 +6763,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d82c2d9c-5f25-43a3-bd89-29d34615c72c")
-		(property "Reference" "C106"
+		(property "Reference" "C92"
 			(at 132.08 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7006,17 +6829,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C1591"
-			(at 129.54 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "e2f31ea3-a8a2-4336-9b12-f84fa7f3521a")
 		)
@@ -7032,7 +6844,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "C106")
+					(reference "C92")
 					(unit 1)
 				)
 			)
@@ -7049,7 +6861,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc50b215-6e88-4055-b18d-dec3d913aa62")
-		(property "Reference" "R102"
+		(property "Reference" "R90"
 			(at 118.11 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7115,17 +6927,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C25803"
-			(at 115.57 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "ccef651c-d3c2-4666-8261-5f49548e4122")
 		)
@@ -7141,7 +6942,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "R102")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -7158,7 +6959,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f07653c5-8d88-4702-88df-582da9d44e81")
-		(property "Reference" "R104"
+		(property "Reference" "R92"
 			(at 137.16 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7222,17 +7023,6 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C25803"
-			(at 134.62 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "7d892152-2c56-4e2f-aad8-429b29350013")
 		)
@@ -7248,7 +7038,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/8b19f54a-acf3-4c4a-a780-bf349312fb82"
-					(reference "R104")
+					(reference "R92")
 					(unit 1)
 				)
 			)
