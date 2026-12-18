@@ -361,6 +361,16 @@
 		)
 		(uuid "1c051e33-b630-4e80-a3a2-d6d167c2d0e1")
 	)
+	(text "Display P/N: ST7735R"
+		(exclude_from_sim no)
+		(at 40.386 15.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "764152ff-fea7-40be-9ce2-5bd45afe094b")
+	)
 	(text "Display\n\n"
 		(exclude_from_sim no)
 		(at 21.59 16.51 0)

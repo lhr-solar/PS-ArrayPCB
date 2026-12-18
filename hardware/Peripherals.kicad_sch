@@ -2002,6 +2002,16 @@
 		)
 		(uuid "5cdb8cc0-6339-4ede-9185-a23f2bc9cb6d")
 	)
+	(text "Buttons functions:\n- IV curve mode selector\n- Temp/Irradiance mode selector\n- Go back to main menu or some bs"
+		(exclude_from_sim no)
+		(at 241.3 49.022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5feb348f-7988-4cdd-baad-a9b0137378b1")
+	)
 	(text "Peltier"
 		(exclude_from_sim no)
 		(at 16.764 72.898 0)
@@ -2061,6 +2071,16 @@
 			(justify left)
 		)
 		(uuid "ed7530bf-0f2b-46b1-98af-d65bded49809")
+	)
+	(text "Buttons to be defined..."
+		(exclude_from_sim no)
+		(at 236.22 60.198 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f6e21b51-1488-4927-a56d-d72ff5f03e2c")
 	)
 	(text "Isolated Leg on 319K pot is PWR"
 		(exclude_from_sim no)

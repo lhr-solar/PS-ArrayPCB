@@ -447,7 +447,7 @@
         "uuid": "ed158f25-c3fc-41e1-adce-b1d4fe340b13"
       }
     ],
-    "used_designators": "F1,Reset1,L1-22,#FLG1-8,IC1-17,R1-134,H1-4,J1-27,Y1,#PWR1-53,D1-56,RV1-2,Q1-5,FB1-2,C1-164,SW1-5,U1-5,TP1-16",
+    "used_designators": "TP1-16,U1-5,SW1-5,C1-164,FB1-2,Q1-5,RV1-2,Y1,D1-56,#PWR1-53,J1-27,H1-4,R1-134,IC1-17,#FLG1-8,Reset1,L1-22,F1",
     "variants": []
   },
   "sheets": [
@@ -462,10 +462,6 @@
     [
       "bd977374-2ad2-44f8-bd92-47e5cb828f7d",
       "Power_Data"
-    ],
-    [
-      "1c4f383a-e92a-4c8a-9b2d-e8d86f1732c5",
-      "PowerProtection"
     ],
     [
       "f8f96ddc-1f73-4278-b1d9-bfc08b030094",
@@ -528,12 +524,12 @@
       "100PinMCU"
     ],
     [
-      "8b19f54a-acf3-4c4a-a780-bf349312fb82",
-      "PowerProtectionLV"
+      "c65baa19-0fe6-40f4-b20c-cc979b0d1eb0",
+      "PowerProtection"
     ],
     [
       "a8cc085c-10a9-4303-b727-0973effb92ad",
-      "12VBuck"
+      "12-5VBuck"
     ],
     [
       "fd698512-9763-4ad0-9f1a-57aed2c6bce5",

@@ -1671,7 +1671,7 @@
 		(uuid "5e50e600-b01f-4257-9969-957d7b77ba3c")
 	)
 	(hierarchical_label "GND"
-		(shape output)
+		(shape input)
 		(at 187.96 62.23 270)
 		(effects
 			(font
@@ -1682,7 +1682,7 @@
 		(uuid "6f90ac54-f33d-41d4-a800-66c6dd5feb8f")
 	)
 	(hierarchical_label "VIN"
-		(shape output)
+		(shape input)
 		(at 50.8 62.23 180)
 		(effects
 			(font
@@ -1693,7 +1693,7 @@
 		(uuid "89d77b31-8b9b-4418-bf89-7bd760a36c4b")
 	)
 	(hierarchical_label "GND"
-		(shape output)
+		(shape input)
 		(at 120.65 95.25 270)
 		(effects
 			(font
@@ -1704,7 +1704,7 @@
 		(uuid "963c5bbc-c351-463a-ad84-902cf9d78055")
 	)
 	(hierarchical_label "GND"
-		(shape output)
+		(shape input)
 		(at 158.75 87.63 270)
 		(effects
 			(font
@@ -1715,7 +1715,7 @@
 		(uuid "a2865667-ccc1-4ee6-8b2c-84c6065c4757")
 	)
 	(hierarchical_label "GND"
-		(shape output)
+		(shape input)
 		(at 203.2 86.36 270)
 		(effects
 			(font
@@ -1726,7 +1726,7 @@
 		(uuid "a2a08d2a-7d86-49a3-834d-cc98d730b09f")
 	)
 	(hierarchical_label "GND"
-		(shape output)
+		(shape input)
 		(at 74.93 74.93 270)
 		(effects
 			(font
@@ -1841,7 +1841,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22n"
+		(property "Value" "2.2n"
 			(at 162.56 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2251,8 +2251,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "B560C"
+		(property "Value" "VSSAF510HM3"
 			(at 158.75 55.5624 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2286,6 +2287,17 @@
 		)
 		(property "Description" "Schottky diode"
 			(at 156.21 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "VSSAF510HM3"
+			(at 156.21 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2769,7 +2781,7 @@
 				)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "47u"
 			(at 162.56 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2803,6 +2815,17 @@
 		)
 		(property "Description" "Inductor"
 			(at 162.56 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" ""
+			(at 162.56 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
