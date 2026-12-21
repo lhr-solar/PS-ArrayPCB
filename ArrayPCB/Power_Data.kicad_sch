@@ -811,7 +811,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 57.15) (xy 157.988 57.15)
+			(xy 156.21 57.15) (xy 157.48 57.15)
 		)
 		(stroke
 			(width 0)
@@ -971,7 +971,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 53.34) (xy 157.988 53.34)
+			(xy 156.21 53.34) (xy 157.48 53.34)
 		)
 		(stroke
 			(width 0)
@@ -1265,7 +1265,7 @@
 		)
 		(uuid "77471aaf-4fa6-472a-b37a-b79e6551e4d4")
 	)
-	(hierarchical_label "+3v3"
+	(hierarchical_label "+3V3"
 		(shape output)
 		(at 265.43 30.48 0)
 		(effects
@@ -2323,7 +2323,7 @@
 				(justify left top)
 			)
 		)
-		(pin "VIN" input
+		(pin "Vin" input
 			(at 99.06 29.21 180)
 			(uuid "3f1ce51f-d359-43c3-aa31-f005e9ec9267")
 			(effects
@@ -2343,7 +2343,7 @@
 				(justify left)
 			)
 		)
-		(pin "VOUT" output
+		(pin "Vout" output
 			(at 134.62 29.21 0)
 			(uuid "c530581c-48bb-4f99-9293-cd68ebbf49d8")
 			(effects
@@ -2362,8 +2362,8 @@
 		)
 	)
 	(sheet
-		(at 157.988 49.53)
-		(size 26.162 10.16)
+		(at 157.48 49.53)
+		(size 26.67 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2378,7 +2378,7 @@
 		)
 		(uuid "9d24276a-badd-4f20-b108-b3d78bbd636d")
 		(property "Sheetname" "USB-C_Connector"
-			(at 157.988 48.8184 0)
+			(at 157.48 48.8184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2389,7 +2389,7 @@
 			)
 		)
 		(property "Sheetfile" "USB-C_Connector.kicad_sch"
-			(at 157.988 60.2746 0)
+			(at 157.48 60.2746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2400,7 +2400,7 @@
 			)
 		)
 		(property "Author" "Shuopu Wang"
-			(at 89.408 -115.062 0)
+			(at 88.9 -115.062 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2411,7 +2411,7 @@
 			)
 		)
 		(property "Date Modified" "9/5/2026"
-			(at 89.408 -115.062 0)
+			(at 88.9 -115.062 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2432,7 +2432,7 @@
 			)
 		)
 		(pin "USB_D+" bidirectional
-			(at 157.988 53.34 180)
+			(at 157.48 53.34 180)
 			(uuid "d82ee494-3c19-4000-9e6b-195d9ffa9ca9")
 			(effects
 				(font
@@ -2442,7 +2442,7 @@
 			)
 		)
 		(pin "USB_D-" bidirectional
-			(at 157.988 57.15 180)
+			(at 157.48 57.15 180)
 			(uuid "09ba0e05-280d-4cfc-80d8-6d80d210a5c3")
 			(effects
 				(font

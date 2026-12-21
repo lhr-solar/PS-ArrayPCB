@@ -1967,7 +1967,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 35.56) (xy 52.07 35.56)
+			(xy 50.8 35.56) (xy 54.61 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2007,7 +2007,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 38.1) (xy 52.07 38.1)
+			(xy 50.8 38.1) (xy 54.61 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2065,6 +2065,16 @@
 		)
 		(uuid "f5ff9e18-5e74-4d5f-8fdc-2ac8288475eb")
 	)
+	(label "CC2"
+		(at 96.52 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "06fb104f-ede7-4a2f-8714-003e5c7299ba")
+	)
 	(label "VBUS_IN"
 		(at 52.07 30.48 0)
 		(effects
@@ -2075,6 +2085,26 @@
 		)
 		(uuid "2a48ed1f-dc7d-4c38-bbcc-b1417c5f4741")
 	)
+	(label "CC1"
+		(at 54.61 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "49fad9bc-9de7-488d-acf4-0a7fdf05470f")
+	)
+	(label "CC2"
+		(at 54.61 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e3294aa8-3939-49e6-9935-ece8f83db10d")
+	)
 	(label "VBUS_IN"
 		(at 63.5 78.74 0)
 		(effects
@@ -2084,6 +2114,16 @@
 			(justify left bottom)
 		)
 		(uuid "e879a343-4040-44ca-859b-5c53011819aa")
+	)
+	(label "CC1"
+		(at 88.9 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fa6f623e-fdf5-4cdb-893b-651e35a8092b")
 	)
 	(hierarchical_label "USB_D+"
 		(shape bidirectional)
@@ -2118,17 +2158,6 @@
 		)
 		(uuid "23158f13-92ad-4941-93b0-f1b8cff4aef4")
 	)
-	(hierarchical_label "CC2"
-		(shape bidirectional)
-		(at 52.07 38.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2b7acb43-51eb-4fa4-9f12-1927ee42daf1")
-	)
 	(hierarchical_label "GND"
 		(shape input)
 		(at 90.17 53.34 270)
@@ -2161,17 +2190,6 @@
 			(justify right)
 		)
 		(uuid "7efbf9ae-a4bd-411a-bd4f-73e22aa56aa3")
-	)
-	(hierarchical_label "CC1"
-		(shape bidirectional)
-		(at 52.07 35.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "98c5750f-70e6-4fa2-8eb9-777cf9081d1e")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -2217,28 +2235,6 @@
 		)
 		(uuid "f4ec8c7e-18bb-4be1-a89d-65ff20130820")
 	)
-	(hierarchical_label "CC1"
-		(shape bidirectional)
-		(at 88.9 41.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f870526d-8e11-4cdd-9f5e-df7546f56408")
-	)
-	(hierarchical_label "CC2"
-		(shape bidirectional)
-		(at 96.52 41.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f9f29e46-bcf2-4cdd-8cbd-013cb79f55a6")
-	)
 	(symbol
 		(lib_id "Device:R")
 		(at 90.17 48.26 180)
@@ -2250,7 +2246,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e4802a2-1696-4f84-a997-10989ac104a8")
-		(property "Reference" "R109"
+		(property "Reference" "R108"
 			(at 86.106 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2323,7 +2319,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/9d24276a-badd-4f20-b108-b3d78bbd636d"
-					(reference "R109")
+					(reference "R108")
 					(unit 1)
 				)
 			)
@@ -2340,7 +2336,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1fe3fa78-8c96-4fec-92a4-65d0f069d53a")
-		(property "Reference" "R110"
+		(property "Reference" "R109"
 			(at 93.726 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2413,7 +2409,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/9d24276a-badd-4f20-b108-b3d78bbd636d"
-					(reference "R110")
+					(reference "R109")
 					(unit 1)
 				)
 			)
@@ -2431,7 +2427,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31c1c8b0-f199-43b5-8a72-395cd877a32e")
-		(property "Reference" "D45"
+		(property "Reference" "D43"
 			(at 82.55 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2511,7 +2507,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/9d24276a-badd-4f20-b108-b3d78bbd636d"
-					(reference "D45")
+					(reference "D43")
 					(unit 1)
 				)
 			)
@@ -2529,7 +2525,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1333329-f4e2-40f5-9812-35a41f66040e")
-		(property "Reference" "J27"
+		(property "Reference" "J25"
 			(at 35.56 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2656,7 +2652,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/9d24276a-badd-4f20-b108-b3d78bbd636d"
-					(reference "J27")
+					(reference "J25")
 					(unit 1)
 				)
 			)
@@ -2752,7 +2748,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da76b70d-1d08-42fa-9779-e2d100318d24")
-		(property "Reference" "D44"
+		(property "Reference" "D42"
 			(at 59.69 24.765 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2825,7 +2821,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/9d24276a-badd-4f20-b108-b3d78bbd636d"
-					(reference "D44")
+					(reference "D42")
 					(unit 1)
 				)
 			)
@@ -2842,7 +2838,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4c3dd7f-84ec-4dcb-899f-0b4a41d3690f")
-		(property "Reference" "C125"
+		(property "Reference" "C110"
 			(at 64.3128 37.9984 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2917,7 +2913,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/9d24276a-badd-4f20-b108-b3d78bbd636d"
-					(reference "C125")
+					(reference "C110")
 					(unit 1)
 				)
 			)

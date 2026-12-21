@@ -447,7 +447,7 @@
         "uuid": "ed158f25-c3fc-41e1-adce-b1d4fe340b13"
       }
     ],
-    "used_designators": "NT1-2,JP1-2,F1,L1-23,Reset1,#FLG1-8,IC1-18,R1-148,H1-4,J1-27,Y1,#PWR1-53,D1-58,RV1-2,Q1-5,FB1-2,C1-180,SW1-5,U1-7,TP1-16",
+    "used_designators": "NT1-2,J1-27,JP1-2,F1,Y1,#PWR1-55,D1-58,L1-23,H1-4,R1-148,Reset1,#FLG1-8,IC1-18,RV1-2,Q1-5,FB1-2,C1-180,SW1-5,U1-8,TP1-18",
     "variants": []
   },
   "sheets": [
@@ -488,8 +488,8 @@
       "LED Drivers4"
     ],
     [
-      "869854c2-d979-4723-aaa5-f9ab3ca0f8dd",
-      "PeltierDriver1"
+      "55fc827c-8bef-4216-b56a-8b9a3b7f561b",
+      "FanInterface"
     ],
     [
       "bb7295fd-31d7-4050-8f14-b0875b3c254f",
@@ -536,32 +536,12 @@
       "12-5VBuck"
     ],
     [
-      "fd698512-9763-4ad0-9f1a-57aed2c6bce5",
-      "PeltierDriver2"
-    ],
-    [
       "04c84b7d-ce93-4f17-9331-c78a878f3bb4",
       "Power_Mux"
     ],
     [
       "9d24276a-badd-4f20-b108-b3d78bbd636d",
       "USB-C_Connector"
-    ],
-    [
-      "4c63599e-530b-4d6f-af05-ebfc32e3a688",
-      "PeltierDriver3"
-    ],
-    [
-      "10184889-df04-43c2-a03f-43d445f8ad60",
-      "PeltierDriver4"
-    ],
-    [
-      "2d21177d-7d0e-46c8-9c3f-cd169dc7f80c",
-      "PeltierDriver5"
-    ],
-    [
-      "64b4db4e-4d78-44d2-bd59-95065144ed76",
-      "PeltierDriver6"
     ],
     [
       "b4045106-c3d0-49fb-9ecf-c6c66b8358b7",

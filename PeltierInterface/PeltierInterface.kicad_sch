@@ -1,0 +1,5056 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "000aa19a-391e-440c-acc1-44af8b6af35a")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 89.154 118.618)
+		(end 133.096 164.338)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "73253d1f-0564-4273-9573-64121fc8cc35")
+	)
+	(rectangle
+		(start 24.384 27.432)
+		(end 215.392 113.03)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9ddcda76-3039-4e3b-a24e-ebd76c58625f")
+	)
+	(rectangle
+		(start 135.128 118.872)
+		(end 179.07 164.592)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ce1cdeaa-45b3-43b5-86d6-fd740bfc1756")
+	)
+	(rectangle
+		(start 23.368 118.872)
+		(end 85.344 192.278)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f6c9ddd8-f62b-45c6-9232-9c8666a91e77")
+	)
+	(text "Shared Connector"
+		(exclude_from_sim no)
+		(at 144.526 121.412 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "28211498-a2d7-4154-b535-4d13b1ae09af")
+	)
+	(text "PWR Connectors"
+		(exclude_from_sim no)
+		(at 98.552 121.158 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "550cb8ea-b7aa-46ae-a51d-48258fd7cec9")
+	)
+	(text "Control Connector"
+		(exclude_from_sim no)
+		(at 32.766 121.412 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8ca55346-3825-4c0b-97ca-953bdbcebc14")
+	)
+	(text "Peltier"
+		(exclude_from_sim no)
+		(at 25.654 29.718 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f4776a1c-03c1-4668-b9d7-6ad82a49e3a6")
+	)
+	(junction
+		(at 190.5 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b96b1e6d-5422-4d23-aa54-cbd8817303b5")
+	)
+	(junction
+		(at 194.31 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dfd9f357-bcce-48e6-809c-da2bf34720ba")
+	)
+	(wire
+		(pts
+			(xy 154.94 147.32) (xy 149.86 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "007fb797-c375-437d-9037-f2a3ba4ea57d")
+	)
+	(wire
+		(pts
+			(xy 194.31 60.96) (xy 194.31 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0125cc4c-98ed-4837-a21e-3c7c1685abea")
+	)
+	(wire
+		(pts
+			(xy 60.96 40.64) (xy 63.5 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01e11a7e-2b64-48fd-9acf-15d02ad91ce5")
+	)
+	(wire
+		(pts
+			(xy 30.48 85.09) (xy 34.29 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "053e688d-d066-4702-92d2-501ecdf0e5b7")
+	)
+	(wire
+		(pts
+			(xy 29.21 48.26) (xy 34.29 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06750a4a-2f19-4148-932f-7258e28cefa1")
+	)
+	(wire
+		(pts
+			(xy 157.48 139.7) (xy 149.86 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a8e9991-a99d-4914-b1c3-2ddc29a044a9")
+	)
+	(wire
+		(pts
+			(xy 110.49 146.05) (xy 100.33 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c880bbf-1f4a-455e-b09c-2e878244c783")
+	)
+	(wire
+		(pts
+			(xy 167.64 80.01) (xy 165.1 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e0d0c26-711a-42c9-b333-b43f97d60111")
+	)
+	(wire
+		(pts
+			(xy 115.57 54.61) (xy 113.03 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f52ee61-b457-481e-8860-09bde3254028")
+	)
+	(wire
+		(pts
+			(xy 130.81 160.02) (xy 120.65 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13b1f35e-86c7-41f7-a012-bb2c52065f07")
+	)
+	(wire
+		(pts
+			(xy 194.31 74.93) (xy 194.31 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16192096-6a35-4335-8444-41d4f2e0eaa5")
+	)
+	(wire
+		(pts
+			(xy 115.57 88.9) (xy 113.03 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "176f7252-994e-4b60-8a02-54403030995c")
+	)
+	(wire
+		(pts
+			(xy 134.62 40.64) (xy 134.62 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "192511f3-433d-423a-a384-6d51cddf9002")
+	)
+	(wire
+		(pts
+			(xy 115.57 93.98) (xy 113.03 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19fc6a85-748b-4c17-b7a7-9f756973ee58")
+	)
+	(wire
+		(pts
+			(xy 115.57 80.01) (xy 113.03 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a56c5d3-7ace-485d-8770-315cf162452d")
+	)
+	(wire
+		(pts
+			(xy 82.55 40.64) (xy 82.55 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e9f2fe2-9cee-4848-90e5-8d20fde56e20")
+	)
+	(wire
+		(pts
+			(xy 115.57 43.18) (xy 113.03 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fd29b8f-4fb1-4edc-a855-7edcfa66a1e5")
+	)
+	(wire
+		(pts
+			(xy 194.31 50.8) (xy 194.31 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2016548c-8089-460e-9c7a-e2edf7c315d8")
+	)
+	(wire
+		(pts
+			(xy 63.5 49.53) (xy 60.96 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "286b4e18-438e-4ba2-bd47-84c8d8690ea2")
+	)
+	(wire
+		(pts
+			(xy 167.64 93.98) (xy 165.1 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c6072c0-0ac8-43b4-9b8f-1e691ed66205")
+	)
+	(wire
+		(pts
+			(xy 167.64 88.9) (xy 165.1 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f145e94-c919-4ee4-94ad-2e5e541365f5")
+	)
+	(wire
+		(pts
+			(xy 100.33 63.5) (xy 100.33 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "365833c2-2154-4195-8088-28d462895402")
+	)
+	(wire
+		(pts
+			(xy 115.57 46.99) (xy 113.03 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "379b0e71-0331-47a2-898c-d9e4928e6319")
+	)
+	(wire
+		(pts
+			(xy 115.57 52.07) (xy 113.03 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39ce8479-e24d-49a3-b57a-8301ef50709e")
+	)
+	(wire
+		(pts
+			(xy 115.57 40.64) (xy 113.03 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a0db405-7196-4694-a83d-1ea98204b9fe")
+	)
+	(wire
+		(pts
+			(xy 110.49 135.89) (xy 100.33 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b1a36f1-15b4-4a07-b37e-7ffb60db6357")
+	)
+	(wire
+		(pts
+			(xy 130.81 135.89) (xy 120.65 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c8339ce-d574-40ea-877d-43559d161353")
+	)
+	(wire
+		(pts
+			(xy 190.5 109.22) (xy 190.5 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ea557c6-dde1-462b-8c5a-ba62e6a06f77")
+	)
+	(wire
+		(pts
+			(xy 30.48 40.64) (xy 30.48 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fa734f0-306d-4f12-a8fe-d68dff86ebf6")
+	)
+	(wire
+		(pts
+			(xy 63.5 52.07) (xy 60.96 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "429fc2a7-b1e7-4296-a9e4-ba9ed1245c0d")
+	)
+	(wire
+		(pts
+			(xy 194.31 58.42) (xy 194.31 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "440eb7c7-7948-4d40-87b0-5285bad458b0")
+	)
+	(wire
+		(pts
+			(xy 167.64 43.18) (xy 165.1 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46b53216-96a7-4207-b55e-66b4749509da")
+	)
+	(wire
+		(pts
+			(xy 133.35 90.17) (xy 138.43 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "474b05e9-c061-4051-8f5e-c613532c2e7b")
+	)
+	(wire
+		(pts
+			(xy 63.5 43.18) (xy 60.96 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48c24c57-19cc-47b7-9d59-e1f1008c09c5")
+	)
+	(wire
+		(pts
+			(xy 130.81 148.59) (xy 120.65 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b1fda11-cbb6-4291-993c-e8633ce2df51")
+	)
+	(wire
+		(pts
+			(xy 63.5 38.1) (xy 60.96 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f05dbb9-928a-4ff0-9789-bd482ba14b9d")
+	)
+	(wire
+		(pts
+			(xy 167.64 38.1) (xy 165.1 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "510668ac-a605-466a-a8c1-8c841cc22f12")
+	)
+	(wire
+		(pts
+			(xy 167.64 52.07) (xy 165.1 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53806d31-e913-4623-9bac-8028341458c2")
+	)
+	(wire
+		(pts
+			(xy 110.49 157.48) (xy 100.33 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54b9fc66-8abc-4c25-931a-f08cffe69a98")
+	)
+	(wire
+		(pts
+			(xy 63.5 88.9) (xy 60.96 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56b12196-6dd6-4679-91b8-e378a597355a")
+	)
+	(wire
+		(pts
+			(xy 115.57 91.44) (xy 113.03 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ae150e8-93b0-4a65-8447-58989e45f637")
+	)
+	(wire
+		(pts
+			(xy 167.64 85.09) (xy 165.1 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "605f5c0f-03e7-4158-979f-8e292277d618")
+	)
+	(wire
+		(pts
+			(xy 81.28 48.26) (xy 86.36 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60874ed2-8c3c-4e0d-b6bd-dacf24fdd52d")
+	)
+	(wire
+		(pts
+			(xy 48.26 105.41) (xy 48.26 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "615d7a37-da8e-45e4-968a-cc6cd6e95abe")
+	)
+	(wire
+		(pts
+			(xy 179.07 109.22) (xy 190.5 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "621b0634-ad56-4374-89b1-6c604e8a90c2")
+	)
+	(wire
+		(pts
+			(xy 157.48 142.24) (xy 149.86 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62756094-47c6-43d5-8936-fb08b2b59a4e")
+	)
+	(wire
+		(pts
+			(xy 115.57 96.52) (xy 113.03 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62adaaba-8f71-45e3-9e28-61473c65ec04")
+	)
+	(wire
+		(pts
+			(xy 48.26 63.5) (xy 48.26 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "653692c9-3616-4845-80b3-044084190b21")
+	)
+	(wire
+		(pts
+			(xy 63.5 91.44) (xy 60.96 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69545866-9f53-415e-9da2-b33a0169ca32")
+	)
+	(wire
+		(pts
+			(xy 30.48 82.55) (xy 30.48 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7188da00-a60c-45da-9edd-ff77807cd303")
+	)
+	(wire
+		(pts
+			(xy 167.64 40.64) (xy 165.1 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7653396a-bdd2-4011-a6f1-a5ce944f68a2")
+	)
+	(wire
+		(pts
+			(xy 194.31 60.96) (xy 203.2 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7700d0e4-7aba-43c3-9cdf-c40c3b38c721")
+	)
+	(wire
+		(pts
+			(xy 63.5 96.52) (xy 60.96 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e8eb0ab-cb96-4e5a-ac1c-2ea78ae19233")
+	)
+	(wire
+		(pts
+			(xy 130.81 146.05) (xy 120.65 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80a1f82d-2ea8-4c75-a6a8-19fabe0601d5")
+	)
+	(wire
+		(pts
+			(xy 63.5 82.55) (xy 60.96 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "866faa4a-657f-4069-8540-26e2305890d1")
+	)
+	(wire
+		(pts
+			(xy 63.5 85.09) (xy 60.96 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86a7fe1a-c471-4963-8c64-5adf804266bb")
+	)
+	(wire
+		(pts
+			(xy 134.62 85.09) (xy 138.43 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8819b90f-8ce3-407f-93a2-107092b76a16")
+	)
+	(wire
+		(pts
+			(xy 190.5 99.06) (xy 190.5 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88f981ec-8898-46fe-bb10-00daaa625e6e")
+	)
+	(wire
+		(pts
+			(xy 110.49 160.02) (xy 100.33 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ee0bbfe-3280-45b5-be18-80919c0830f8")
+	)
+	(wire
+		(pts
+			(xy 82.55 43.18) (xy 86.36 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ff6c393-e0c1-4094-9a90-06169b88418a")
+	)
+	(wire
+		(pts
+			(xy 115.57 82.55) (xy 113.03 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "933a4e7a-868d-4c82-b46c-61144c3aadc3")
+	)
+	(wire
+		(pts
+			(xy 63.5 46.99) (xy 60.96 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b59060c-98e0-4e01-ac68-5ca6cdb2cf15")
+	)
+	(wire
+		(pts
+			(xy 110.49 133.35) (xy 100.33 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c1c03c5-12bf-4f64-acf3-df05b52f12e1")
+	)
+	(wire
+		(pts
+			(xy 115.57 49.53) (xy 113.03 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9de08f6e-bbf3-43ee-ac0b-aef0486b1e0d")
+	)
+	(wire
+		(pts
+			(xy 167.64 46.99) (xy 165.1 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f6f194a-a979-4c57-8332-9d94f25a3f32")
+	)
+	(wire
+		(pts
+			(xy 157.48 137.16) (xy 149.86 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a239e3de-0caa-4bdf-9c0c-9c9c616c48d1")
+	)
+	(wire
+		(pts
+			(xy 167.64 91.44) (xy 165.1 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3cd1cda-3a5b-4f7d-b25e-90864027f170")
+	)
+	(wire
+		(pts
+			(xy 152.4 63.5) (xy 152.4 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7eeb4cb-2a40-424b-8e13-ef457b8dd558")
+	)
+	(wire
+		(pts
+			(xy 29.21 90.17) (xy 34.29 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aee7982d-0ebe-41ff-ae34-8e03ef708119")
+	)
+	(wire
+		(pts
+			(xy 190.5 109.22) (xy 196.85 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b01d683a-0550-4aa3-8748-112362c99d15")
+	)
+	(wire
+		(pts
+			(xy 167.64 96.52) (xy 165.1 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9a655e9-06a8-44bc-9e6b-0f814efb6434")
+	)
+	(wire
+		(pts
+			(xy 130.81 133.35) (xy 120.65 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd1036b7-246c-455d-a667-68d2a78349d3")
+	)
+	(wire
+		(pts
+			(xy 115.57 38.1) (xy 113.03 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf4d5c7f-e653-470e-9d34-bc3e2aed16a1")
+	)
+	(wire
+		(pts
+			(xy 82.55 82.55) (xy 82.55 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4c7b26b-041f-4c35-8b49-5d3cc7b4979c")
+	)
+	(wire
+		(pts
+			(xy 134.62 43.18) (xy 138.43 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8bfdc13-7bc3-42b4-8deb-4e95e3793d92")
+	)
+	(wire
+		(pts
+			(xy 167.64 82.55) (xy 165.1 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb89bff3-5ff0-4936-9c0e-f07b41cff652")
+	)
+	(wire
+		(pts
+			(xy 154.94 152.4) (xy 154.94 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd47924e-6add-435e-8d63-0d6d3f3a580f")
+	)
+	(wire
+		(pts
+			(xy 130.81 157.48) (xy 120.65 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd6bdc68-b012-440b-946a-9e38d5a95787")
+	)
+	(wire
+		(pts
+			(xy 167.64 49.53) (xy 165.1 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdcb9cfa-12cf-4487-86e9-710f303d265d")
+	)
+	(wire
+		(pts
+			(xy 133.35 48.26) (xy 138.43 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d177edfe-a9ba-4df9-b995-76094da28f1a")
+	)
+	(wire
+		(pts
+			(xy 110.49 148.59) (xy 100.33 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7604991-5898-495d-a21e-44e8a7d41e97")
+	)
+	(wire
+		(pts
+			(xy 63.5 80.01) (xy 60.96 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d78f42e9-17ec-4842-b46c-fe39f5da3e0a")
+	)
+	(wire
+		(pts
+			(xy 134.62 82.55) (xy 134.62 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8e5dc78-5186-4385-95c1-fd5a1f1e0d9e")
+	)
+	(wire
+		(pts
+			(xy 30.48 43.18) (xy 34.29 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1152d45-7cda-4dd9-8e8d-ea3ad586007d")
+	)
+	(wire
+		(pts
+			(xy 81.28 90.17) (xy 86.36 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e19e05dd-90d5-4680-bfd0-cded0dd96fd6")
+	)
+	(wire
+		(pts
+			(xy 115.57 85.09) (xy 113.03 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e36a7262-80c3-4fcb-8ca6-76bdf2878569")
+	)
+	(wire
+		(pts
+			(xy 152.4 105.41) (xy 152.4 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4df05b3-db26-40e2-9ad6-9ecf627c0ffb")
+	)
+	(wire
+		(pts
+			(xy 167.64 54.61) (xy 165.1 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6f6b863-0b3e-401d-9301-bf91ec21fb8b")
+	)
+	(wire
+		(pts
+			(xy 100.33 105.41) (xy 100.33 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb9898e1-f14b-4449-940f-fc53d9954a94")
+	)
+	(wire
+		(pts
+			(xy 63.5 93.98) (xy 60.96 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebf31771-1429-4aa2-a7ec-cdf6bc4a99ad")
+	)
+	(wire
+		(pts
+			(xy 60.96 54.61) (xy 63.5 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2210aac-c5b6-41e1-84bc-0b1fa477451a")
+	)
+	(wire
+		(pts
+			(xy 82.55 85.09) (xy 86.36 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3578360-62bf-4382-99d7-adf15f33e509")
+	)
+	(wire
+		(pts
+			(xy 157.48 144.78) (xy 149.86 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f80a7545-2f53-4ea1-8564-8d8c7307ae2e")
+	)
+	(label "Vref"
+		(at 133.35 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "040f3192-e73d-450e-8b2b-cca5235a2b80")
+	)
+	(label "FAULT"
+		(at 167.64 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "087e6b5d-be62-4ec3-8575-7a7453eef119")
+	)
+	(label "Peltier4+"
+		(at 130.81 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "094a76f3-7bbd-4ab5-ba4e-13312d163261")
+	)
+	(label "Peltier3-"
+		(at 110.49 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "25a005e2-accd-4698-8585-e019db8a5204")
+	)
+	(label "FAULT"
+		(at 63.5 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "26b0c886-a23a-466e-b14b-802e73f8bf26")
+	)
+	(label "Peltier1+"
+		(at 110.49 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "28b485aa-8f6d-4a64-9b53-a0916d71dd51")
+	)
+	(label "Peltier5+"
+		(at 110.49 157.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2cb1473f-e975-49ae-add5-d7ed6639172d")
+	)
+	(label "FAULT"
+		(at 115.57 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "369ea97f-5cf6-464f-a734-8e662855a34a")
+	)
+	(label "Peltier3+"
+		(at 110.49 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "43526528-efea-43f7-9640-19597cf2cc16")
+	)
+	(label "FAULT"
+		(at 63.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "451b41f9-b6ce-4885-b0a6-52161cacf0f7")
+	)
+	(label "Peltier5-"
+		(at 110.49 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4fa765a6-54fb-4555-905b-2492c244621a")
+	)
+	(label "Vref"
+		(at 133.35 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5093dc9d-1703-4c67-9f21-c0694f0b3e23")
+	)
+	(label "Vref"
+		(at 203.2 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6c2317cf-616c-4ea7-b8f0-d1f18ef5e45e")
+	)
+	(label "FAULT"
+		(at 179.07 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7683f337-2333-4702-9aec-f8aa0be56980")
+	)
+	(label "Peltier1-"
+		(at 110.49 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8c7a996f-9836-451e-b9cb-9a58e4e8ea7b")
+	)
+	(label "Peltier2-"
+		(at 130.81 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9c1f252b-8c30-4c1d-814a-1ec2be69246c")
+	)
+	(label "FAULT"
+		(at 167.64 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e5c6a88-aa4d-43c4-bef0-75cba6b75416")
+	)
+	(label "Peltier6+"
+		(at 130.81 157.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a5d924cf-1ea1-432c-9f33-f852e10d42b9")
+	)
+	(label "FAULT"
+		(at 115.57 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c1cf7671-9dfa-4c75-954b-8facbc8a149a")
+	)
+	(label "Vref"
+		(at 81.28 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ccd87ff5-e277-480b-a940-7c036f35f3ba")
+	)
+	(label "Vref"
+		(at 81.28 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd353324-c6a5-461f-a4a2-845fada6c8d9")
+	)
+	(label "Vref"
+		(at 29.21 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de08e7a2-22a2-4965-94ca-289ffa76419a")
+	)
+	(label "Peltier2+"
+		(at 130.81 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e154c0e5-649f-4c15-90ee-577614d37df0")
+	)
+	(label "Peltier4-"
+		(at 130.81 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f5d8aeca-84db-4c76-9287-1934d5b95ca3")
+	)
+	(label "Vref"
+		(at 29.21 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5e066e1-c6f4-422f-8fdc-cbbe806b63ab")
+	)
+	(label "Peltier6-"
+		(at 130.81 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f98f6d8e-9db5-4e4d-b413-b3968a27b4df")
+	)
+	(hierarchical_label "Peltier4-"
+		(shape output)
+		(at 63.5 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0be19133-b033-4ff4-b7b2-ca7becd53388")
+	)
+	(hierarchical_label "Peltier5-"
+		(shape output)
+		(at 115.57 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0d3d5aa7-b37f-4159-a271-be67e6dcb536")
+	)
+	(hierarchical_label "+3V3"
+		(shape input)
+		(at 190.5 99.06 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0fb2812b-8147-496f-9017-63072a9fff48")
+	)
+	(hierarchical_label "GND"
+		(shape output)
+		(at 100.33 105.41 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "12d7a23e-81e3-4eab-9a3c-3f49618e5751")
+	)
+	(hierarchical_label "Peltier5+"
+		(shape output)
+		(at 115.57 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "15958be5-75ae-484e-bf97-17c1e504c2c2")
+	)
+	(hierarchical_label "Peltier1 ISENSE"
+		(shape output)
+		(at 35.56 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1f52d561-b176-4904-bc66-f4cf7585af07")
+	)
+	(hierarchical_label "+12V"
+		(shape input)
+		(at 30.48 40.64 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "205d2498-717a-4a0b-b7a3-ce50f0c72381")
+	)
+	(hierarchical_label "Peltier2 PWM"
+		(shape output)
+		(at 35.56 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "291637d0-7c3a-4def-9929-54ae055bf2c3")
+	)
+	(hierarchical_label "Peltier3 PWM"
+		(shape output)
+		(at 35.56 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2be8211f-1eec-4bee-8504-d5761c48ce08")
+	)
+	(hierarchical_label "Peltier3 PWM"
+		(shape output)
+		(at 167.64 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2c61bd42-538d-4069-bd99-b3a9d55385f1")
+	)
+	(hierarchical_label "Peltier3 EN"
+		(shape output)
+		(at 167.64 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2ef688c7-b9f3-4801-a992-ed8a40e6d747")
+	)
+	(hierarchical_label "Peltier3+"
+		(shape output)
+		(at 167.64 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "378ab070-88b1-4f04-a5ce-4ce0d7d09853")
+	)
+	(hierarchical_label "Peltier2 ISENSE"
+		(shape output)
+		(at 115.57 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "39a043cd-10e7-4d42-870b-944718e7d446")
+	)
+	(hierarchical_label "GND"
+		(shape output)
+		(at 154.94 152.4 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3d24a402-d992-4f0d-b962-f9828a0a0f16")
+	)
+	(hierarchical_label "Peltier4+"
+		(shape output)
+		(at 63.5 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "43003c63-5541-4661-a5f7-bb2a1fe95d1d")
+	)
+	(hierarchical_label "Peltier5 PWM"
+		(shape output)
+		(at 67.31 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4525654b-4603-4739-9b8a-08eb723a3310")
+	)
+	(hierarchical_label "+12V"
+		(shape input)
+		(at 82.55 40.64 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "45f188a7-a5d8-48bf-b335-ee64998ef7e8")
+	)
+	(hierarchical_label "Peltier6+"
+		(shape output)
+		(at 167.64 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4712a432-4abc-4e62-9337-bce5982053d6")
+	)
+	(hierarchical_label "PELTIER_FAULT"
+		(shape output)
+		(at 196.85 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "48f619ed-6509-4f59-9af6-a4be82fa51cc")
+	)
+	(hierarchical_label "+3V3"
+		(shape input)
+		(at 157.48 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4a8d3fe9-deb8-4b7f-9b68-e4e44b7c74e5")
+	)
+	(hierarchical_label "Peltier6 EN"
+		(shape output)
+		(at 167.64 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4be7c6e6-d5ef-4e50-8212-ab4f9128ba88")
+	)
+	(hierarchical_label "Peltier5 EN"
+		(shape output)
+		(at 67.31 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "50211d51-db01-417f-86f4-f2b52f01ba8a")
+	)
+	(hierarchical_label "+12V"
+		(shape input)
+		(at 134.62 40.64 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "526a0b7c-8feb-44d8-b962-4b31b0368d6d")
+	)
+	(hierarchical_label "GND"
+		(shape output)
+		(at 194.31 74.93 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "560100a2-6ab5-41d0-9aec-a8e85975309d")
+	)
+	(hierarchical_label "Peltier6 EN"
+		(shape output)
+		(at 67.31 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5c6a0902-3a16-4d3c-9cfd-04d37eb067cf")
+	)
+	(hierarchical_label "Peltier2 EN"
+		(shape output)
+		(at 35.56 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5e00486f-2040-4e12-9709-b4ff91b92e69")
+	)
+	(hierarchical_label "Peltier2 EN"
+		(shape output)
+		(at 115.57 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "66202dfd-a68b-4f63-be8a-dcaf952335b6")
+	)
+	(hierarchical_label "Peltier6-"
+		(shape output)
+		(at 167.64 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6702072a-dc5e-4f06-a051-d66af442fe0e")
+	)
+	(hierarchical_label "Peltier4 EN"
+		(shape output)
+		(at 63.5 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6820c553-d1f7-4f0d-8891-b6f2055bb3ac")
+	)
+	(hierarchical_label "Peltier2 PWM"
+		(shape output)
+		(at 115.57 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6eb2b52b-f295-4d83-af7f-6ce0261afb9e")
+	)
+	(hierarchical_label "Peltier2-"
+		(shape output)
+		(at 115.57 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6eb5f14e-a198-4f66-bfdb-b1d64878feaa")
+	)
+	(hierarchical_label "Peltier1-"
+		(shape output)
+		(at 63.5 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "73e05348-ac19-489d-9d40-47c62d128953")
+	)
+	(hierarchical_label "SLEEP_GPIO"
+		(shape output)
+		(at 115.57 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7445d4c8-4d04-42fe-8259-a485a24d1676")
+	)
+	(hierarchical_label "Peltier1 PWM"
+		(shape output)
+		(at 63.5 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7f481f6d-170e-4ab1-b625-b748411e7bca")
+	)
+	(hierarchical_label "SLEEP_GPIO"
+		(shape output)
+		(at 115.57 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "876acb25-b516-483e-8930-420c18eed7c6")
+	)
+	(hierarchical_label "Peltier5 ISENSE"
+		(shape output)
+		(at 67.31 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "888d0968-4e9b-48ee-a5f7-b74164a3a2cc")
+	)
+	(hierarchical_label "Peltier6 ISENSE"
+		(shape output)
+		(at 167.64 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "89bbe4db-a96f-4d13-bed6-97de43aa52e8")
+	)
+	(hierarchical_label "GND"
+		(shape output)
+		(at 100.33 63.5 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8c33847c-8030-4b16-92a3-bec4897da603")
+	)
+	(hierarchical_label "SLEEP_GPIO"
+		(shape output)
+		(at 63.5 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "98dd2248-9d6c-4a8c-9595-5ab6deacda47")
+	)
+	(hierarchical_label "Peltier1+"
+		(shape output)
+		(at 63.5 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a15144b3-1821-45e5-b49e-1a72b8b5d474")
+	)
+	(hierarchical_label "GND"
+		(shape output)
+		(at 152.4 63.5 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a29163b0-560e-4146-9983-6a9a1eedbaee")
+	)
+	(hierarchical_label "GND"
+		(shape output)
+		(at 152.4 105.41 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a3e13048-115e-4a89-b2cb-83d12402bf44")
+	)
+	(hierarchical_label "SLEEP_GPIO"
+		(shape output)
+		(at 167.64 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a72aeefc-5427-4581-83c1-17c68258d4ae")
+	)
+	(hierarchical_label "Peltier1 ISENSE"
+		(shape output)
+		(at 63.5 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ac3a0a7b-83bc-446e-ad45-05d4e932f882")
+	)
+	(hierarchical_label "SLEEP_GPIO"
+		(shape output)
+		(at 157.48 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b01f3e14-147a-40f2-9e82-d96c5598535b")
+	)
+	(hierarchical_label "+3V3"
+		(shape input)
+		(at 194.31 48.26 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b098ebad-e345-4f2b-8195-1c9fb788d358")
+	)
+	(hierarchical_label "GND"
+		(shape output)
+		(at 48.26 105.41 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b4fd6317-dfe6-44e4-8df7-a6c5155dd940")
+	)
+	(hierarchical_label "Peltier2 ISENSE"
+		(shape output)
+		(at 35.56 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b5cafaf4-ab07-43b4-9dc0-293fd72d86f9")
+	)
+	(hierarchical_label "Peltier5 ISENSE"
+		(shape output)
+		(at 115.57 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b7de3a05-8bc4-406a-a9e3-f81f2d341660")
+	)
+	(hierarchical_label "Peltier1 EN"
+		(shape output)
+		(at 63.5 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bbe9509e-ef36-42bf-9ef4-d7699fe22a1c")
+	)
+	(hierarchical_label "+12V"
+		(shape input)
+		(at 134.62 82.55 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "be86b77c-f132-455c-8b98-95720ecb4225")
+	)
+	(hierarchical_label "Peltier4 PWM"
+		(shape output)
+		(at 35.56 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c0374544-8009-47f6-858c-852788f160b1")
+	)
+	(hierarchical_label "Peltier4 ISENSE"
+		(shape output)
+		(at 35.56 181.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c1edf240-7fe9-4b20-afd5-7d2f76508f01")
+	)
+	(hierarchical_label "Peltier3-"
+		(shape output)
+		(at 167.64 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c25b051d-2527-47e7-8f7e-71cb7fe59aa7")
+	)
+	(hierarchical_label "+12V"
+		(shape input)
+		(at 30.48 82.55 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2b83b0f-1730-482f-923b-c58fc5dec750")
+	)
+	(hierarchical_label "Peltier6 PWM"
+		(shape output)
+		(at 67.31 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c5437fb7-de94-4bf3-8da0-723e137dc648")
+	)
+	(hierarchical_label "Peltier1 PWM"
+		(shape output)
+		(at 35.56 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c65a12f8-241d-4747-9aac-8ac4f5d1574b")
+	)
+	(hierarchical_label "GND"
+		(shape output)
+		(at 48.26 63.5 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c888c56e-c2a0-46d3-b4ce-6d0c824b8420")
+	)
+	(hierarchical_label "Peltier3 ISENSE"
+		(shape output)
+		(at 35.56 166.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cd91428a-a26c-4f64-b5eb-70fb4b63e4f3")
+	)
+	(hierarchical_label "Peltier4 PWM"
+		(shape output)
+		(at 63.5 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d469d454-40bf-474e-b99f-ced1f03e524a")
+	)
+	(hierarchical_label "Peltier3 ISENSE"
+		(shape output)
+		(at 167.64 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d742a54c-0da0-4a8a-9e40-993376461474")
+	)
+	(hierarchical_label "Peltier5 PWM"
+		(shape output)
+		(at 115.57 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d83231fc-18ee-4dbf-a118-8564b970f9e5")
+	)
+	(hierarchical_label "PELTIER_FAULT"
+		(shape output)
+		(at 157.48 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d95c05d0-66c5-426c-8547-3faea137c9fb")
+	)
+	(hierarchical_label "+12V"
+		(shape input)
+		(at 157.48 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dc50c7a0-a244-4d64-9475-60280a094617")
+	)
+	(hierarchical_label "SLEEP_GPIO"
+		(shape output)
+		(at 63.5 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df20dd8a-4389-4f89-a352-cbec6fe9d3ca")
+	)
+	(hierarchical_label "Peltier2+"
+		(shape output)
+		(at 115.57 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df2a9d61-57d2-47e4-a82d-91751c17c691")
+	)
+	(hierarchical_label "Peltier3 EN"
+		(shape output)
+		(at 35.56 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e3040c5b-5b0b-45cb-ab97-3ffecba78758")
+	)
+	(hierarchical_label "SLEEP_GPIO"
+		(shape output)
+		(at 167.64 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e48f4a64-f576-4eeb-b157-cbd7e1c31e10")
+	)
+	(hierarchical_label "Peltier1 EN"
+		(shape output)
+		(at 35.56 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e5209685-4c26-4402-b145-d466aa2acd4c")
+	)
+	(hierarchical_label "+12V"
+		(shape input)
+		(at 82.55 82.55 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e56937ef-f767-441f-ae35-6dd48085cfe8")
+	)
+	(hierarchical_label "Peltier4 EN"
+		(shape output)
+		(at 35.56 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e85b1f76-1247-4945-8bd3-0458467ee78b")
+	)
+	(hierarchical_label "Peltier6 PWM"
+		(shape output)
+		(at 167.64 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5aae3a6-0df3-4ec4-b6a9-ffce6f7d3ed6")
+	)
+	(hierarchical_label "Peltier5 EN"
+		(shape output)
+		(at 115.57 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f6663643-366d-4423-a6c8-d17994ed1174")
+	)
+	(hierarchical_label "Peltier4 ISENSE"
+		(shape output)
+		(at 63.5 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f7c758f6-1ee6-49f7-bce4-b4097ab1f6fd")
+	)
+	(hierarchical_label "Peltier6 ISENSE"
+		(shape output)
+		(at 67.31 166.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fb8706c7-885e-4402-898a-8ce438e00949")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 95.25 133.35 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2a332e4a-3621-44c6-922b-07ce6f7cba4d")
+		(property "Reference" "J7"
+			(at 95.25 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Peltier1"
+			(at 95.25 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 95.25 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "865cd8e7-7685-407a-a8c3-46dd0627e9a2")
+		)
+		(pin "1"
+			(uuid "ed2765c5-f70d-4bb3-985b-54bd65050d50")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 144.78 142.24 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "300dc39c-a0cd-473e-92bc-f602ddefa154")
+		(property "Reference" "J13"
+			(at 144.78 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 144.78 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 144.78 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "ea1a81bd-f7ff-48c4-86b0-220a74cea82b")
+		)
+		(pin "3"
+			(uuid "ca928be5-10eb-45f7-b81e-677af9d90129")
+		)
+		(pin "1"
+			(uuid "69650068-8099-44a4-8463-59c0e03477a7")
+		)
+		(pin "2"
+			(uuid "71f998e6-54d8-49b2-8fbb-574ff3248ff0")
+		)
+		(pin "4"
+			(uuid "71416202-669a-46ea-9d44-e5db10b7e1b0")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 30.48 163.83 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "394f1bff-8316-42b4-9b29-77e424873855")
+		(property "Reference" "J3"
+			(at 30.48 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 30.48 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 30.48 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7ae262dd-9d14-461f-ba7c-2eb770c6f0a7")
+		)
+		(pin "3"
+			(uuid "1120f386-3131-4272-a81a-2f28ad08c49d")
+		)
+		(pin "1"
+			(uuid "6d009ee8-8830-40eb-8d7f-00ce2b2e87b1")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 194.31 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "591b6c31-dc49-4fec-bf2b-e810f09dd7d0")
+		(property "Reference" "R2"
+			(at 198.882 56.388 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6.49k"
+			(at 196.596 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 192.532 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 194.31 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "25d41626-6327-44af-b6a4-4d5dbe8a3702")
+		)
+		(pin "1"
+			(uuid "3e575617-4875-4af5-9077-bc2a89fc538f")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 30.48 148.59 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a07287d-4808-4d91-90b9-bba3c0fb2274")
+		(property "Reference" "J2"
+			(at 30.48 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 30.48 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 30.48 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c9767e58-3040-4de0-9dcf-9e8932b2ee39")
+		)
+		(pin "3"
+			(uuid "a2e701dc-2797-4ea1-bf5c-b2650b9e8bbf")
+		)
+		(pin "1"
+			(uuid "0fcd4ec4-40b0-49ab-bb9f-7a84eaff5eed")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 30.48 133.35 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "65740f32-6ff8-41a8-b752-45f384235218")
+		(property "Reference" "J1"
+			(at 30.48 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 30.48 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 30.48 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4b19658e-dcc1-44f5-84fd-30eb3946ff72")
+		)
+		(pin "3"
+			(uuid "9f359bcb-d211-43e5-8228-8c328e7602f8")
+		)
+		(pin "1"
+			(uuid "c4384ccd-123b-400b-8b45-407788bb7874")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 95.25 146.05 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "69854f23-8cc1-4336-ba80-a90d422c426c")
+		(property "Reference" "J8"
+			(at 95.25 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Peltier3"
+			(at 95.25 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 95.25 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0245a3b7-8467-4f89-86c5-3aa69c603c76")
+		)
+		(pin "1"
+			(uuid "0a879dc1-1638-47cc-b916-32bf3b7281bb")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 115.57 133.35 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "71375e37-bf71-4047-83e4-06aedb6ce64a")
+		(property "Reference" "J10"
+			(at 115.57 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Peltier2"
+			(at 115.57 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 115.57 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5d73dfda-cb29-4b81-9cc9-d388dee50722")
+		)
+		(pin "1"
+			(uuid "f04aab0b-7cb6-4677-b65a-02194f2cdc08")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 194.31 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79045852-5f1b-424b-aad1-70512e158288")
+		(property "Reference" "R3"
+			(at 199.644 66.548 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 197.104 66.548 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 192.532 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 194.31 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f2f96103-6fa4-40af-98ba-2e3694688ef0")
+		)
+		(pin "1"
+			(uuid "4b8a2c27-6898-468a-b7c0-399c0cf454ae")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 30.48 179.07 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac21445b-72f9-4297-a520-c39737638eb8")
+		(property "Reference" "J4"
+			(at 30.48 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 30.48 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 30.48 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8838664b-175f-471e-a630-09f4548a52c0")
+		)
+		(pin "3"
+			(uuid "2f7d39aa-6373-4eac-ab7f-f1bc82ddd1ed")
+		)
+		(pin "1"
+			(uuid "9e35aa12-31e8-4838-9e5b-5ec50c186e9f")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 115.57 157.48 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b6a2473b-9cfd-4aa9-a20c-78beb58d0368")
+		(property "Reference" "J12"
+			(at 115.57 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Peltier6"
+			(at 115.57 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b110f2c6-218a-44c8-8695-51d35fe8af74")
+		)
+		(pin "1"
+			(uuid "9f5ee609-7b1f-4a75-95c8-c06952deebad")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 190.5 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c4d060ea-0739-4581-bfbf-2d53b1b41f03")
+		(property "Reference" "R1"
+			(at 193.04 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 193.04 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 188.722 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 190.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "15893b28-1fa1-4ed3-9140-cb01ff7831bc")
+		)
+		(pin "1"
+			(uuid "0d1f2227-1606-40ff-8c1c-6c629f3086e2")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 115.57 146.05 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc90a679-fe5f-4606-b483-7fa43bc143dd")
+		(property "Reference" "J11"
+			(at 115.57 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Peltier4"
+			(at 115.57 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 115.57 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "562c4a10-c346-4292-a65b-4c50128912e1")
+		)
+		(pin "1"
+			(uuid "12d2409d-de39-4020-a778-259f3ca870f8")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 62.23 163.83 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f670d795-059e-4b75-85e1-9a97aef3cec8")
+		(property "Reference" "J6"
+			(at 62.23 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 62.23 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 62.23 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5fb56338-9675-4b7d-84de-017849cfffdd")
+		)
+		(pin "3"
+			(uuid "fd1ed074-3f1e-44d8-94a4-76e859b5c62d")
+		)
+		(pin "1"
+			(uuid "0ba8256c-56c0-46ff-8c29-70b3088620d4")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 62.23 148.59 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ff3ac4cb-5b58-4061-9c75-f6aaaf280041")
+		(property "Reference" "J5"
+			(at 62.23 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 62.23 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 62.23 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "38648ac1-dd31-4619-a592-6a71401a6473")
+		)
+		(pin "3"
+			(uuid "e119180f-c2db-4c7d-bd6b-2aeb834580f6")
+		)
+		(pin "1"
+			(uuid "1378a636-ba8f-45f9-af64-e8e7ec46bb01")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 95.25 157.48 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffccc3e9-6bcc-49c2-9063-e30d60a2f3d5")
+		(property "Reference" "J9"
+			(at 95.25 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Peltier5"
+			(at 95.25 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 95.25 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "35dc631e-1ade-4ea2-a12d-5bba0fcb3ffd")
+		)
+		(pin "1"
+			(uuid "d8860c68-d0dd-4b19-b859-bc8cc8971c47")
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 77.47)
+		(size 26.67 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0ab857a9-adf6-4002-9220-b7ba0408b623")
+		(property "Sheetname" "PeltierDriver5"
+			(at 86.36 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PeltierDriver.kicad_sch"
+			(at 86.106 103.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Vin" input
+			(at 86.36 85.09 180)
+			(uuid "e68070e9-98d6-4930-bc57-89d5d23c4ae0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN PWM" input
+			(at 113.03 80.01 0)
+			(uuid "ecf0fb58-863a-418b-9e25-3f294c4ecb61")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN GPIO" input
+			(at 113.03 82.55 0)
+			(uuid "faa0b442-cd2d-49a6-9065-17bff6c48474")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" output
+			(at 100.33 102.87 270)
+			(uuid "d743ab3a-df9a-4c53-acbd-1472d0812f6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VREF" input
+			(at 86.36 90.17 180)
+			(uuid "df73e2e6-d62e-4ddd-83bd-f9363fe37fe2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLEEP GPIO" output
+			(at 113.03 85.09 0)
+			(uuid "0e814d3a-4b2d-49c3-b990-2c0f959a0d3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT GPIO" output
+			(at 113.03 88.9 0)
+			(uuid "ca6ff3dc-a870-4341-88ff-9222f75a1ce2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISENSE ADC" output
+			(at 113.03 91.44 0)
+			(uuid "4d403378-b944-4175-9838-ef8e34fb5fe3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier+" output
+			(at 113.03 93.98 0)
+			(uuid "e272bf9c-caf3-42c3-8653-21afc195f148")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier-" output
+			(at 113.03 96.52 0)
+			(uuid "62042e07-d7c1-4413-8a7f-b137216fc94f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 138.43 77.47)
+		(size 26.67 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "99b7e88f-ab2f-406f-9210-f26498fbcb96")
+		(property "Sheetname" "PeltierDriver6"
+			(at 138.43 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PeltierDriver.kicad_sch"
+			(at 138.176 103.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Vin" input
+			(at 138.43 85.09 180)
+			(uuid "576964b6-3b99-4d68-94a3-93c912bba87e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN PWM" input
+			(at 165.1 80.01 0)
+			(uuid "57cfe483-1ee5-433e-8b75-5d68b401b8b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN GPIO" input
+			(at 165.1 82.55 0)
+			(uuid "3d72f2a0-0e81-4f1d-9677-74e9a7beee4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" output
+			(at 152.4 102.87 270)
+			(uuid "e6e49281-2352-4809-93c7-f66ab4ff5c00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VREF" input
+			(at 138.43 90.17 180)
+			(uuid "232df4aa-3419-46f0-997f-7a747d45ac37")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLEEP GPIO" output
+			(at 165.1 85.09 0)
+			(uuid "a1a6e10c-7c75-4c2a-ad0a-826664d9defb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT GPIO" output
+			(at 165.1 88.9 0)
+			(uuid "664ee7e7-8e6d-43e6-9961-01c77d9b9dfd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISENSE ADC" output
+			(at 165.1 91.44 0)
+			(uuid "d1eaee4f-1e29-49db-82c0-d208773cfb84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier+" output
+			(at 165.1 93.98 0)
+			(uuid "cca22fe4-9f44-4a18-8f1e-2031d971e8d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier-" output
+			(at 165.1 96.52 0)
+			(uuid "382c9bff-7960-48af-b95a-9f8f2735f884")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 138.43 35.56)
+		(size 26.67 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b176a814-8721-45b5-a6af-84c72a37e8b0")
+		(property "Sheetname" "PeltierDriver3"
+			(at 138.43 34.8484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PeltierDriver.kicad_sch"
+			(at 138.176 61.468 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Vin" input
+			(at 138.43 43.18 180)
+			(uuid "0cadd7f5-7aef-4e41-8b30-8d4010367e77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN PWM" input
+			(at 165.1 38.1 0)
+			(uuid "bd8e674f-510f-4639-ab29-ab82a5d11ace")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN GPIO" input
+			(at 165.1 40.64 0)
+			(uuid "7a78b217-b680-42d5-a31b-d6199c6aa1aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" output
+			(at 152.4 60.96 270)
+			(uuid "74e4bdbb-99eb-4dc2-8a18-87e532a0707d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VREF" input
+			(at 138.43 48.26 180)
+			(uuid "bb76fb18-7acb-4e33-a985-22ff563e53b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLEEP GPIO" output
+			(at 165.1 43.18 0)
+			(uuid "268467b1-d9f4-48b0-8e04-358301c56934")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT GPIO" output
+			(at 165.1 46.99 0)
+			(uuid "35c7cc01-c1f8-4af8-9e2e-7e307f918e96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISENSE ADC" output
+			(at 165.1 49.53 0)
+			(uuid "ca0d7e28-13f9-48de-8ceb-2e96d1041f52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier+" output
+			(at 165.1 52.07 0)
+			(uuid "49c217e3-4c61-41b8-8ce5-b1168de04289")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier-" output
+			(at 165.1 54.61 0)
+			(uuid "5f528b38-bfae-4563-86d7-9905e29eb306")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 34.29 77.47)
+		(size 26.67 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b979c6fc-f3dd-4f79-9be2-def4601bd45d")
+		(property "Sheetname" "PeltierDriver4"
+			(at 34.29 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PeltierDriver.kicad_sch"
+			(at 34.036 103.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Vin" input
+			(at 34.29 85.09 180)
+			(uuid "eda207c4-1de2-466d-8c2a-a71e3872c5f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN PWM" input
+			(at 60.96 80.01 0)
+			(uuid "a73d064d-ab33-4ead-8846-6c808765e68b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN GPIO" input
+			(at 60.96 82.55 0)
+			(uuid "bf674401-d26b-47f0-aa0d-7fe66adcb033")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" output
+			(at 48.26 102.87 270)
+			(uuid "dea7523f-ec48-4ec4-81f6-10b2a2fe5db3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VREF" input
+			(at 34.29 90.17 180)
+			(uuid "7759e4d8-4f69-4a33-9b6f-edc868cf29c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLEEP GPIO" output
+			(at 60.96 85.09 0)
+			(uuid "5b60d293-332e-4ea4-baea-4f798a49ee05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT GPIO" output
+			(at 60.96 88.9 0)
+			(uuid "2b1584ef-3c7c-46b0-bc01-620e4b5f717f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISENSE ADC" output
+			(at 60.96 91.44 0)
+			(uuid "70bad8b7-a333-4bed-876d-36f731961bbf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier+" output
+			(at 60.96 93.98 0)
+			(uuid "32496215-7df1-4915-9236-c54c9d76b365")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier-" output
+			(at 60.96 96.52 0)
+			(uuid "5b594de6-ffc5-4d34-b3c2-ca28fbcb738a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 35.56)
+		(size 26.67 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f0d69b96-2e3e-4249-8485-75289f4b1c1a")
+		(property "Sheetname" "PeltierDriver2"
+			(at 86.36 34.8484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PeltierDriver.kicad_sch"
+			(at 86.106 61.468 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Vin" input
+			(at 86.36 43.18 180)
+			(uuid "52fd057d-23ac-4fba-9e74-7e0c4266bc4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN PWM" input
+			(at 113.03 38.1 0)
+			(uuid "a4b8e142-0eff-46ad-aba6-e3958eab37d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN GPIO" input
+			(at 113.03 40.64 0)
+			(uuid "84879b39-5248-4b6e-92fe-eaf9b914d4af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" output
+			(at 100.33 60.96 270)
+			(uuid "059ee9fc-8b9d-48fd-9269-f0d43633731b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VREF" input
+			(at 86.36 48.26 180)
+			(uuid "2959d48b-abfc-44df-98bd-e9a0e310f90c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISENSE ADC" output
+			(at 113.03 49.53 0)
+			(uuid "34e21ee1-70b1-4a76-a198-c92702f54464")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier+" output
+			(at 113.03 52.07 0)
+			(uuid "d46f3068-3ffc-40d0-a89d-26bf629c9526")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier-" output
+			(at 113.03 54.61 0)
+			(uuid "2a760c3a-c25a-448a-8fd6-a7b47ee12cf5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT GPIO" output
+			(at 113.03 46.99 0)
+			(uuid "533a0abd-0cec-4ce1-a27a-aaf4ba75be10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SLEEP GPIO" output
+			(at 113.03 43.18 0)
+			(uuid "eae817d7-77ed-4346-af4b-02d64bb18475")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 34.29 35.56)
+		(size 26.67 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fa2a4c54-6210-4932-ae65-937d9bee835a")
+		(property "Sheetname" "PeltierDriver1"
+			(at 34.29 34.8484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PeltierDriver.kicad_sch"
+			(at 34.036 61.468 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Vin" input
+			(at 34.29 43.18 180)
+			(uuid "5aaed982-8ded-4537-b269-470d23e00397")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN PWM" input
+			(at 60.96 38.1 0)
+			(uuid "88e0191e-0658-4756-9658-779c3f0aa77f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN GPIO" input
+			(at 60.96 40.64 0)
+			(uuid "11dbda6a-fdaf-49d0-879c-b61c6e602dc8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" output
+			(at 48.26 60.96 270)
+			(uuid "77743712-4e90-4695-81c3-4ca3160477ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VREF" input
+			(at 34.29 48.26 180)
+			(uuid "38ee3101-ea28-4912-9678-239c25417c86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLEEP GPIO" output
+			(at 60.96 43.18 0)
+			(uuid "4ea5e819-bc0e-487c-a180-f2b5259d53ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT GPIO" output
+			(at 60.96 46.99 0)
+			(uuid "bf3ce5a2-02e2-4b83-8b77-fa614eb6f264")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISENSE ADC" output
+			(at 60.96 49.53 0)
+			(uuid "dceb37aa-0785-42f4-bc01-ead16db14bd6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier+" output
+			(at 60.96 52.07 0)
+			(uuid "6941e0d8-6962-4fb1-8b33-68918bb0a8ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Peltier-" output
+			(at 60.96 54.61 0)
+			(uuid "f3e0d029-3d0d-446f-a71b-d21ce31f3cf4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PeltierInterface"
+				(path "/000aa19a-391e-440c-acc1-44af8b6af35a"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
