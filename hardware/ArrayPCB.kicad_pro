@@ -447,7 +447,7 @@
         "uuid": "ed158f25-c3fc-41e1-adce-b1d4fe340b13"
       }
     ],
-    "used_designators": "TP1-16,U1-5,SW1-5,C1-164,FB1-2,Q1-5,RV1-2,Y1,D1-56,#PWR1-53,J1-27,H1-4,R1-134,IC1-17,#FLG1-8,Reset1,L1-22,F1",
+    "used_designators": "NT1-2,JP1-2,F1,L1-23,Reset1,#FLG1-8,IC1-18,R1-148,H1-4,J1-27,Y1,#PWR1-53,D1-58,RV1-2,Q1-5,FB1-2,C1-180,SW1-5,U1-7,TP1-16",
     "variants": []
   },
   "sheets": [
@@ -462,6 +462,10 @@
     [
       "bd977374-2ad2-44f8-bd92-47e5cb828f7d",
       "Power_Data"
+    ],
+    [
+      "e004652b-339c-4366-9911-692548c57a20",
+      "BackupPP"
     ],
     [
       "f8f96ddc-1f73-4278-b1d9-bfc08b030094",
@@ -566,6 +570,10 @@
     [
       "6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6",
       "48-12V Buck"
+    ],
+    [
+      "06011142-131e-4d49-8df2-3b32b7bff914",
+      "IVCurveTracer"
     ]
   ],
   "text_variables": {},

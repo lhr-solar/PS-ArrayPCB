@@ -3608,6 +3608,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 44.45) (xy 24.13 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7207712-bef2-429f-b62c-e43dd539c030")
+	)
+	(wire
+		(pts
 			(xy 218.44 149.86) (xy 213.36 149.86)
 		)
 		(stroke
@@ -3785,6 +3795,16 @@
 			(type default)
 		)
 		(uuid "cd791966-56db-47b6-b4fe-1cac9eb75f12")
+	)
+	(wire
+		(pts
+			(xy 21.59 50.8) (xy 21.59 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdbe16f0-b34a-4cbf-836c-68fa81783d94")
 	)
 	(wire
 		(pts
@@ -5377,7 +5397,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01a1d669-7805-40da-bb4b-c83a6f574117")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR030"
 			(at 156.21 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5437,7 +5457,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR028")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -5625,7 +5645,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "041cce16-e4bd-4b56-b2ab-2d09eb02f5bd")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR046"
 			(at 266.7 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5685,7 +5705,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR047")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -5783,7 +5803,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05acce54-028e-40c1-b292-6fa0898a9109")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR07"
 			(at 50.8 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -5843,7 +5863,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR05")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -5942,7 +5962,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ca3aa7e-b46d-4601-843c-cac9c6f2e2d8")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR023"
 			(at 124.46 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -6003,7 +6023,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR021")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -6022,7 +6042,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ccd2d14-65c0-464a-8397-f5e512925826")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR018"
 			(at 115.57 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -6082,7 +6102,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR016")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -6099,7 +6119,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e9fc337-6180-4b82-ab5c-97c6d2ce29c8")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR015"
 			(at 97.79 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6159,7 +6179,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR013")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -6177,7 +6197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "103782e4-c6e7-4a42-81aa-ac08a0e16740")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR017"
 			(at 111.76 146.71 0)
 			(hide yes)
 			(show_name no)
@@ -6238,7 +6258,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR015")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -6495,7 +6515,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f79a66b-1841-4dfc-8d72-4c5ede0e7279")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR047"
 			(at 266.7 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -6556,7 +6576,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR048")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -6840,7 +6860,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a332e4a-3621-44c6-922b-07ce6f7cba4d")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 64.77 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6902,7 +6922,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -6920,7 +6940,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a703883-1377-4554-b77e-d7202c088b41")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR041"
 			(at 218.44 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6980,7 +7000,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR042")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -6997,7 +7017,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "308dd565-db9e-407d-bf13-a9879813725a")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR04"
 			(at 34.29 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7057,7 +7077,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR03")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -7075,7 +7095,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33f776ef-8a1c-477a-960c-0860c4943e78")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR031"
 			(at 166.37 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -7135,7 +7155,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR030")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -7152,7 +7172,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34095f2b-bec1-48f3-b6e3-31436d93aa8d")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR021"
 			(at 123.19 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7212,7 +7232,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR019")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -7230,7 +7250,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "342442b7-e0a9-4ea9-b742-4b0443a36c23")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR042"
 			(at 236.22 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -7290,7 +7310,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR043")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -7705,7 +7725,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56d07db4-e849-4c85-b842-fd6cfa9cb2fe")
-		(property "Reference" "J8"
+		(property "Reference" "J9"
 			(at 104.648 124.206 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7781,7 +7801,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J8")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -7874,7 +7894,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e533545-acbe-4001-a8f0-9622caae53f1")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR026"
 			(at 137.16 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7934,7 +7954,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR024")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -7953,7 +7973,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f91e80b-3794-4830-9434-9830040cb696")
-		(property "Reference" "J13"
+		(property "Reference" "J14"
 			(at 156.21 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8015,7 +8035,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J13")
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -8033,7 +8053,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5fdb7fca-20cc-499d-ace1-3402efc7514f")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR06"
 			(at 39.37 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -8093,7 +8113,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR053")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -8112,7 +8132,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "61f6c038-36a7-4608-82e3-c1371df79112")
-		(property "Reference" "J11"
+		(property "Reference" "J12"
 			(at 128.27 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8180,7 +8200,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J11")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -8292,7 +8312,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65a0e2c5-27e1-4790-91ae-0dfc0ee9fb1f")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR040"
 			(at 218.44 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8352,7 +8372,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR041")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -8371,7 +8391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "661c207d-677e-4724-b8bb-f5f80440fd3c")
-		(property "Reference" "R6"
+		(property "Reference" "R5"
 			(at 269.24 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8446,7 +8466,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "R6")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -8463,7 +8483,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6698893b-c90e-4547-a059-5463b13e7670")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR045"
 			(at 246.38 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8523,7 +8543,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR046")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -8623,7 +8643,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69854f23-8cc1-4336-ba80-a90d422c426c")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 64.77 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8685,7 +8705,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J3")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -9050,7 +9070,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6cc99a3a-88e3-4631-8b62-d1b71585f03b")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR022"
 			(at 124.46 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -9110,7 +9130,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR020")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -9209,7 +9229,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "71375e37-bf71-4047-83e4-06aedb6ce64a")
-		(property "Reference" "J5"
+		(property "Reference" "J6"
 			(at 85.09 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9271,7 +9291,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J5")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -9366,7 +9386,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88c280d7-d575-463d-ad05-5881540588cb")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR09"
 			(at 55.88 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9426,7 +9446,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR07")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -9523,7 +9543,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ee31d72-ee61-4315-acc2-ad5dcc9413fd")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR08"
 			(at 53.34 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9583,7 +9603,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR06")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -9696,7 +9716,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97443ba6-d397-4bbe-b312-5526fbedc261")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR011"
 			(at 69.85 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -9757,7 +9777,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR09")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -9776,7 +9796,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "998b972b-8101-4c7b-9905-372d0eb3196c")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR013"
 			(at 85.09 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -9837,7 +9857,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR011")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -9854,7 +9874,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ab8b05c-fa9a-4d1c-8818-3e69648fb69a")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR012"
 			(at 85.09 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -9914,7 +9934,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR010")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -10008,7 +10028,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d6b76d3-0f39-42a3-b16a-26e640349b3e")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR050"
 			(at 278.13 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10068,7 +10088,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR051")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -10085,7 +10105,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e6829f3-56d2-4c67-8bb4-d9c5b9563ca0")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR044"
 			(at 246.38 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -10145,7 +10165,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR045")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -10163,7 +10183,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f772780-de53-438d-b311-9e2e07941b69")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR016"
 			(at 100.33 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10223,7 +10243,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR014")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -10242,7 +10262,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a09d4e58-468b-42ef-9967-2b5009784105")
-		(property "Reference" "J9"
+		(property "Reference" "J10"
 			(at 107.95 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10310,7 +10330,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J9")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -10327,7 +10347,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a42bbaea-318a-4a4c-88bb-2d9905cf10fb")
-		(property "Reference" "J10"
+		(property "Reference" "J11"
 			(at 121.666 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10401,7 +10421,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J10")
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -10419,7 +10439,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a90543ef-e394-4418-b65b-45132d1442d6")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR033"
 			(at 184.15 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -10479,7 +10499,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR032")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -10496,7 +10516,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9ea28e2-c1ff-4538-94a4-16f752d2b088")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR049"
 			(at 278.13 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10556,7 +10576,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR050")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -10654,7 +10674,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae0cf5e3-1a47-4cbe-9249-41e7cd39cfd0")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR027"
 			(at 143.51 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10714,7 +10734,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR025")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -10733,7 +10753,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6a2473b-9cfd-4aa9-a20c-78beb58d0368")
-		(property "Reference" "J7"
+		(property "Reference" "J8"
 			(at 85.09 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10795,7 +10815,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J7")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -10814,7 +10834,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6bb3b9a-555e-49c2-8366-1c5eb8d12d97")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR025"
 			(at 134.62 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -10875,7 +10895,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR023")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -10970,7 +10990,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b75d07bb-975e-4bf2-866d-0fb5363db9ed")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR034"
 			(at 184.15 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11030,7 +11050,84 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR033")
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 21.59 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7a1064c-0d14-4b69-a9d8-a576247413dd")
+		(property "Reference" "#PWR03"
+			(at 21.59 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 21.59 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 21.59 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50c24a65-9af4-4cef-ac26-23c6bcb3ef0f")
+		)
+		(instances
+			(project "ArrayPCB"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -11048,7 +11145,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bbf57e92-bfa4-4632-929b-8c78b2efbe37")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR014"
 			(at 95.25 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -11108,7 +11205,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR012")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -11205,7 +11302,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c259747a-89b3-4e6e-8212-85e485ca7954")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR029"
 			(at 156.21 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -11265,7 +11362,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR027")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -11282,7 +11379,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c44db878-7d51-4bcf-9378-6e3fd5ccf4be")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR043"
 			(at 246.38 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11342,7 +11439,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR044")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -11360,7 +11457,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c57555d0-4380-4baf-a023-ac9a32a416bc")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR05"
 			(at 38.1 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -11420,7 +11517,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR04")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -11518,7 +11615,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9095c64-f478-4df5-9335-2b4e946471c4")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR019"
 			(at 116.84 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11578,7 +11675,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR017")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -11596,7 +11693,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc48f731-532e-4752-9431-7899fb4f114f")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR010"
 			(at 69.85 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11656,7 +11753,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR08")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -11675,7 +11772,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc90a679-fe5f-4606-b483-7fa43bc143dd")
-		(property "Reference" "J6"
+		(property "Reference" "J7"
 			(at 85.09 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11737,7 +11834,87 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J6")
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 16.51 44.45 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ceb2873e-8358-465d-818f-a9e07a13715e")
+		(property "Reference" "J2"
+			(at 16.51 39.878 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "12V"
+			(at 16.51 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 16.51 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 16.51 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 16.51 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "478040bd-ef4e-498a-9de4-e927d148d83b")
+		)
+		(pin "2"
+			(uuid "6b302f69-c498-42b0-a8b9-0b2ec5bf7f8b")
+		)
+		(instances
+			(project "ArrayPCB"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -11756,7 +11933,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf70b959-0310-4d1a-ae74-4c77c5f872d5")
-		(property "Reference" "J12"
+		(property "Reference" "J13"
 			(at 156.21 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11818,7 +11995,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J12")
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -12099,7 +12276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd3c978c-368f-4e3f-9443-9ceef4117e98")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR020"
 			(at 121.92 136.5 0)
 			(hide yes)
 			(show_name no)
@@ -12159,7 +12336,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR018")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -12176,7 +12353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7a8f689-f71f-4755-93f2-ff2cada86c78")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR048"
 			(at 275.59 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -12236,7 +12413,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR049")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -12253,7 +12430,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fcc16d6a-e949-44fe-8438-976cf6dd1e50")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR024"
 			(at 130.81 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -12313,7 +12490,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR022")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -12330,7 +12507,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fdd4a7a5-fb9f-4b31-ad5e-888bcba8b58c")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR028"
 			(at 156.21 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -12390,7 +12567,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR026")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -12408,7 +12585,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff4ac781-f5d6-4fb5-8f0c-f4dbe3165a72")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR032"
 			(at 166.37 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12468,7 +12645,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "#PWR031")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -12487,7 +12664,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ffccc3e9-6bcc-49c2-9063-e30d60a2f3d5")
-		(property "Reference" "J4"
+		(property "Reference" "J5"
 			(at 64.77 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12549,7 +12726,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13"
-					(reference "J4")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -14814,6 +14991,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "12V Backup" input
+			(at 24.13 44.45 180)
+			(uuid "6f749fc1-5dbc-4098-b3f4-3d34d0adedc1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

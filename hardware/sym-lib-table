@@ -8,4 +8,6 @@
 	(lib (name "TPS54560BDDA") (type "KiCad") (uri "${KIPRJMOD}/external parts/TPS54560BDDA/TPS54560BDDA.kicad_sym") (options "") (descr ""))
 	(lib (name "TPS92515HVDGQT") (type "KiCad") (uri "${KIPRJMOD}/external parts/TPS92515HVDGQT/TPS92515HVDGQT.kicad_sym") (options "") (descr ""))
 	(lib (name "DRV8874PWPR") (type "KiCad") (uri "${KIPRJMOD}/external parts/DRV8874PWPR/DRV8874PWPR.kicad_sym") (options "") (descr ""))
+	(lib (name "INA181A3IDBVR") (type "KiCad") (uri "${KIPRJMOD}/external parts/INA181A3IDBVR/2026-12-21_05-26-54.kicad_sym") (options "") (descr ""))
+	(lib (name "OPA2172IDR") (type "KiCad") (uri "${KIPRJMOD}/external parts/OPA2172IDR/2026-12-21_05-43-53.kicad_sym") (options "") (descr ""))
 )

@@ -1944,7 +1944,7 @@
 	)
 	(rectangle
 		(start 87.63 31.75)
-		(end 138.43 66.294)
+		(end 138.43 67.564)
 		(stroke
 			(width 0.254)
 			(type solid)
@@ -2002,9 +2002,9 @@
 		)
 		(uuid "5cdb8cc0-6339-4ede-9185-a23f2bc9cb6d")
 	)
-	(text "Buttons functions:\n- IV curve mode selector\n- Temp/Irradiance mode selector\n- Go back to main menu or some bs"
+	(text "Buttons functions:\n- IV curve mode selector\n- Temp/Irradiance mode selector\n- Go back to main menu or some bs like scroll up and down or something"
 		(exclude_from_sim no)
-		(at 241.3 49.022 0)
+		(at 245.11 48.768 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4710,7 +4710,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0934d5b1-f4d7-4560-8f7d-9f32d79f52bb")
-		(property "Reference" "R75"
+		(property "Reference" "R76"
 			(at 222.25 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4774,7 +4774,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
-					(reference "R75")
+					(reference "R76")
 					(unit 1)
 				)
 			)
@@ -4872,7 +4872,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12623938-0fc6-4716-96ab-cd4950463646")
-		(property "Reference" "R76"
+		(property "Reference" "R77"
 			(at 223.52 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4936,7 +4936,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
-					(reference "R76")
+					(reference "R77")
 					(unit 1)
 				)
 			)
@@ -5278,7 +5278,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55b2b0ef-07ec-4ea5-bb3c-fb8935ae17ca")
-		(property "Reference" "R78"
+		(property "Reference" "R79"
 			(at 223.52 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5342,7 +5342,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
-					(reference "R78")
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -5461,7 +5461,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "591b6c31-dc49-4fec-bf2b-e810f09dd7d0")
-		(property "Reference" "R73"
+		(property "Reference" "R74"
 			(at 189.992 99.568 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5525,7 +5525,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
-					(reference "R73")
+					(reference "R74")
 					(unit 1)
 				)
 			)
@@ -5542,7 +5542,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79045852-5f1b-424b-aad1-70512e158288")
-		(property "Reference" "R74"
+		(property "Reference" "R75"
 			(at 190.754 109.728 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5606,7 +5606,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
-					(reference "R74")
+					(reference "R75")
 					(unit 1)
 				)
 			)
@@ -5624,7 +5624,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85e1c468-caf5-4ac9-aa59-2556500270ee")
-		(property "Reference" "R77"
+		(property "Reference" "R78"
 			(at 223.52 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5688,7 +5688,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
-					(reference "R77")
+					(reference "R78")
 					(unit 1)
 				)
 			)
@@ -5869,7 +5869,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4d060ea-0739-4581-bfbf-2d53b1b41f03")
-		(property "Reference" "R72"
+		(property "Reference" "R73"
 			(at 184.15 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5933,7 +5933,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
-					(reference "R72")
+					(reference "R73")
 					(unit 1)
 				)
 			)
@@ -6099,6 +6099,52 @@
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
 					(reference "C74")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 148.844 32.512)
+		(size 53.594 32.004)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "06011142-131e-4d49-8df2-3b32b7bff914")
+		(property "Sheetname" "IVCurveTracer"
+			(at 148.844 31.8004 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IVCurveTracer.kicad_sch"
+			(at 148.844 65.1006 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ArrayPCB"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
+					(page "31")
 				)
 			)
 		)

@@ -2568,7 +2568,6 @@
 				)
 			)
 			(embedded_fonts no)
-			(embedded_files)
 		)
 		(symbol "lhrs_special:STM32G473VET6"
 			(exclude_from_sim no)
@@ -4492,7 +4491,6 @@
 				)
 			)
 			(embedded_fonts no)
-			(embedded_files)
 		)
 	)
 	(rectangle
@@ -10296,7 +10294,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09f50b85-acc6-41dc-9347-2ec72fcb7201")
-		(property "Reference" "R?"
+		(property "Reference" "R95"
 			(at 262.509 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10392,7 +10390,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R?")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -10410,7 +10408,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "153f185c-0e79-4567-8b62-bc273656e9fa")
-		(property "Reference" "U?"
+		(property "Reference" "U3"
 			(at 86.614 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10791,7 +10789,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "U?")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -10809,7 +10807,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35e72a91-68d0-4d31-ab1e-9950ed2fd951")
-		(property "Reference" "C?"
+		(property "Reference" "C97"
 			(at 228.6 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10905,7 +10903,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C97")
 					(unit 1)
 				)
 			)
@@ -10923,7 +10921,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a0958d2-97bb-4edd-be62-40cee252fb07")
-		(property "Reference" "R?"
+		(property "Reference" "R91"
 			(at 199.39 151.765 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11007,7 +11005,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R?")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -11024,7 +11022,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3cc68c63-0a8e-4d16-be3c-b68637182f2b")
-		(property "Reference" "Reset?"
+		(property "Reference" "Reset1"
 			(at 208.2292 99.1616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11110,7 +11108,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "Reset?")
+					(reference "Reset1")
 					(unit 1)
 				)
 			)
@@ -11128,7 +11126,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44f64493-03a0-423f-bebd-e4997570df4a")
-		(property "Reference" "C?"
+		(property "Reference" "C93"
 			(at 203.2 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11224,7 +11222,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C93")
 					(unit 1)
 				)
 			)
@@ -11242,7 +11240,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "516bb9e3-222f-4c81-a9c0-af8502c7842f")
-		(property "Reference" "D?"
+		(property "Reference" "D38"
 			(at 265.43 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11341,7 +11339,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "D?")
+					(reference "D38")
 					(unit 1)
 				)
 			)
@@ -11359,7 +11357,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "573c0977-1d20-4296-b934-ad97672505ed")
-		(property "Reference" "R?"
+		(property "Reference" "R89"
 			(at 196.215 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11455,7 +11453,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R?")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -11472,7 +11470,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b41a734-ec9b-4adb-a580-1e076e2c5798")
-		(property "Reference" "R?"
+		(property "Reference" "R94"
 			(at 262.128 152.146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11558,7 +11556,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R?")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -11575,7 +11573,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5bbc135a-ad40-480b-95c8-6ce0a87c3bed")
-		(property "Reference" "C?"
+		(property "Reference" "C98"
 			(at 241.427 27.813 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11671,7 +11669,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C98")
 					(unit 1)
 				)
 			)
@@ -11689,7 +11687,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5fb09475-d277-4498-a07f-277aec7a0ea9")
-		(property "Reference" "C?"
+		(property "Reference" "C95"
 			(at 215.9 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11785,7 +11783,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C95")
 					(unit 1)
 				)
 			)
@@ -11802,7 +11800,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "657421a3-1875-4ae8-a3ad-26485cebf459")
-		(property "Reference" "J?"
+		(property "Reference" "J26"
 			(at 221.996 147.574 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11872,7 +11870,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "J?")
+					(reference "J26")
 					(unit 1)
 				)
 			)
@@ -11889,7 +11887,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69663a8c-662e-4209-9b0b-9427176e72ca")
-		(property "Reference" "Y?"
+		(property "Reference" "Y1"
 			(at 38.608 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11973,7 +11971,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "Y?")
+					(reference "Y1")
 					(unit 1)
 				)
 			)
@@ -11991,7 +11989,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c2a533f-70d4-48c4-81ba-2583653fd8da")
-		(property "Reference" "C?"
+		(property "Reference" "C90"
 			(at 190.5 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12087,7 +12085,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C90")
 					(unit 1)
 				)
 			)
@@ -12105,7 +12103,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6ff9a394-908a-4ef6-bf95-3f3a626d2f08")
-		(property "Reference" "C?"
+		(property "Reference" "C91"
 			(at 195.58 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12201,7 +12199,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C91")
 					(unit 1)
 				)
 			)
@@ -12218,7 +12216,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74229430-943d-4456-bd7e-511ea50700b7")
-		(property "Reference" "J?"
+		(property "Reference" "J25"
 			(at 223.012 129.794 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12308,7 +12306,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "J?")
+					(reference "J25")
 					(unit 1)
 				)
 			)
@@ -12325,7 +12323,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75add71b-2db2-4da3-9602-06e27da00d67")
-		(property "Reference" "R?"
+		(property "Reference" "R92"
 			(at 246.888 152.146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12411,7 +12409,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R?")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -12429,7 +12427,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b42b6a0-f990-4231-9780-62c33a9a7007")
-		(property "Reference" "C?"
+		(property "Reference" "C99"
 			(at 263.525 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12525,7 +12523,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C99")
 					(unit 1)
 				)
 			)
@@ -12544,7 +12542,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "817c2f47-aaea-4bda-b85b-e16ea74be56c")
-		(property "Reference" "R?"
+		(property "Reference" "R90"
 			(at 199.39 140.335 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12628,7 +12626,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R?")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -12645,7 +12643,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82230f2f-64b8-45b9-8463-345744e1c66a")
-		(property "Reference" "R?"
+		(property "Reference" "R96"
 			(at 273.812 106.426 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12731,7 +12729,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R?")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -12748,7 +12746,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bb86932-26ba-4050-ab5d-881aa402f936")
-		(property "Reference" "C?"
+		(property "Reference" "C87"
 			(at 28.194 68.072 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12834,7 +12832,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C87")
 					(unit 1)
 				)
 			)
@@ -12852,7 +12850,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7fd5de7-0e7b-4aa8-a4f1-0a80e4a63675")
-		(property "Reference" "D?"
+		(property "Reference" "D39"
 			(at 275.844 99.3774 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12938,7 +12936,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "D?")
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -12956,7 +12954,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2caec10-a973-441b-a2d9-f2d5ab423b2a")
-		(property "Reference" "SW?"
+		(property "Reference" "SW5"
 			(at 248.666 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13054,7 +13052,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "SW?")
+					(reference "SW5")
 					(unit 1)
 				)
 			)
@@ -13072,7 +13070,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5a21c57-c312-4bf4-be25-fa425ee0ee8a")
-		(property "Reference" "C?"
+		(property "Reference" "C88"
 			(at 179.705 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13168,7 +13166,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C88")
 					(unit 1)
 				)
 			)
@@ -13185,7 +13183,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c982010e-89e0-43d5-9e94-dc6882ad5439")
-		(property "Reference" "FB?"
+		(property "Reference" "FB1"
 			(at 86.36 182.372 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13269,7 +13267,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "FB?")
+					(reference "FB1")
 					(unit 1)
 				)
 			)
@@ -13287,7 +13285,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d94b5884-247f-45f7-8cf9-3a2bc200b853")
-		(property "Reference" "D?"
+		(property "Reference" "D37"
 			(at 252.984 97.7899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13373,7 +13371,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "D?")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -13390,7 +13388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dcf81099-fa1c-4d9a-9528-4618b04e0e10")
-		(property "Reference" "C?"
+		(property "Reference" "C86"
 			(at 28.448 46.482 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13476,7 +13474,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C86")
 					(unit 1)
 				)
 			)
@@ -13494,7 +13492,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e21b0757-a757-486d-9756-cf0f4da5061c")
-		(property "Reference" "FB?"
+		(property "Reference" "FB2"
 			(at 253.9492 46.355 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13578,7 +13576,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "FB?")
+					(reference "FB2")
 					(unit 1)
 				)
 			)
@@ -13596,7 +13594,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee63ab34-feb9-43e9-acfe-c97424c587f1")
-		(property "Reference" "C?"
+		(property "Reference" "C94"
 			(at 210.82 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13692,7 +13690,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C94")
 					(unit 1)
 				)
 			)
@@ -13709,7 +13707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f2afbff5-9f8a-4515-b764-4d9d311f482b")
-		(property "Reference" "R?"
+		(property "Reference" "R93"
 			(at 254.508 152.146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13795,7 +13793,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "R?")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -13812,7 +13810,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5d92b0f-1ed4-4a29-8d2f-e473e553e2b8")
-		(property "Reference" "C?"
+		(property "Reference" "C92"
 			(at 197.231 100.4316 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13909,7 +13907,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C92")
 					(unit 1)
 				)
 			)
@@ -13927,7 +13925,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7a282a2-488c-4827-8ca6-39091e130634")
-		(property "Reference" "C?"
+		(property "Reference" "C96"
 			(at 226.06 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14023,7 +14021,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C96")
 					(unit 1)
 				)
 			)
@@ -14041,7 +14039,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd9d9351-21a4-4fe6-97d1-ff2fdb025003")
-		(property "Reference" "C?"
+		(property "Reference" "C89"
 			(at 180.34 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14137,7 +14135,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/96b564b6-90d6-4835-b5d5-ed4226a5ad9c"
-					(reference "C?")
+					(reference "C89")
 					(unit 1)
 				)
 			)
