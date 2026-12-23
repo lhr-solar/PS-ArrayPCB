@@ -2568,7 +2568,6 @@
 				)
 			)
 			(embedded_fonts no)
-			(embedded_files)
 		)
 		(symbol "lhrs_special:STM32G473VET6"
 			(exclude_from_sim no)
@@ -4492,7 +4491,6 @@
 				)
 			)
 			(embedded_fonts no)
-			(embedded_files)
 		)
 	)
 	(rectangle

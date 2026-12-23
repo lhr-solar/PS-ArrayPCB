@@ -927,6 +927,36 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Inductor Sizing:\nL_{min} = V_{OUT} × (V_{IN,max} − V_{OUT}) / (I_{OUT} × K_{IND} × V_{IN,max} × f_{SW})\nL_{min} = 12V × (53V − 12V) / (2A × 0.3 × 53V × 400kHz) ≈ 38.7µH → 47µH\nΔI_{L} = V_{OUT} × (V_{IN,max} − V_{OUT}) / (V_{IN,max} × L11 × f_{SW}) = 12V × 41V / (53V × 47µH × 400kHz) ≈ 0.49A_{pp}\nI_{L,peak} = I_{OUT} + ΔI_{L} / 2 = 2A + 0.25A ≈ 2.25A  (Isat ≥ 3A)\n\n53V VIN max = power supply max"
+		(exclude_from_sim no)
+		(at 135.636 131.826 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4854b66e-5246-4d49-acdc-39f56f58ea24")
+	)
+	(text "FB Divider:\nV_{OUT} = V_{REF} × (1 + R121 / R122) = 0.8V × (1 + 143k / 10.2k) = 12.02V\nR121 = R122 × (V_{OUT} − V_{REF}) / V_{REF} = 10.2k × (12V − 0.8V) / 0.8V = 142.8k → 143k"
+		(exclude_from_sim no)
+		(at 137.922 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "496dd264-e3b3-44a6-8e63-c2cfeb03678f")
+	)
+	(text "EN Divider:\nV_{START} = V_{EN} × (1 + R117 / R118) − I_{1} × R117 = 1.2V × (1 + 442k / 41.2k) − 1.2µA × 442k ≈ 13.5V\nV_{STOP} = V_{START} − I_{HYS} × R117 = 13.5V − 3.4µA × 442k ≈ 12.0V"
+		(exclude_from_sim no)
+		(at 137.668 119.634 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7f86ff27-3f4c-4e6d-b945-a27b23602f9a")
+	)
 	(junction
 		(at 177.8 46.99)
 		(diameter 0)
@@ -1841,7 +1871,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2n"
+		(property "Value" "27n"
 			(at 162.56 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2610,7 +2640,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "kicad-embed://tps54560b.pdf"
 			(at 147.32 254.61 0)
 			(hide yes)
 			(show_name no)
@@ -2955,7 +2985,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "40.2k"
+		(property "Value" "15.4k"
 			(at 161.29 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3365,7 +3395,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22p"
+		(property "Value" "47p"
 			(at 175.26 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
