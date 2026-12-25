@@ -10,4 +10,5 @@
 	(lib (name "DRV8874PWPR") (type "KiCad") (uri "${KIPRJMOD}/external parts/DRV8874PWPR/DRV8874PWPR.kicad_sym") (options "") (descr ""))
 	(lib (name "INA181A3IDBVR") (type "KiCad") (uri "${KIPRJMOD}/external parts/INA181A3IDBVR/2026-12-21_05-26-54.kicad_sym") (options "") (descr ""))
 	(lib (name "OPA2172IDR") (type "KiCad") (uri "${KIPRJMOD}/external parts/OPA2172IDR/2026-12-21_05-43-53.kicad_sym") (options "") (descr ""))
+	(lib (name "B3F-1000") (type "KiCad") (uri "${KIPRJMOD}/external parts/B3F-1000 /B3F-1000.kicad_sym") (options "") (descr ""))
 )

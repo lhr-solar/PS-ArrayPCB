@@ -1923,7 +1923,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "073f28a1-656e-40ee-84bf-165a4990b892")
-		(property "Reference" "R121"
+		(property "Reference" "R119"
 			(at 123.19 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1987,7 +1987,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R121")
+					(reference "R119")
 					(unit 1)
 				)
 			)
@@ -2109,7 +2109,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
 			(at 110.49 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2188,7 +2188,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
 			(at 203.2 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -2327,7 +2327,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3eae67c0-c1cb-4d46-a9e5-6bbc4ff4a661")
-		(property "Reference" "R124"
+		(property "Reference" "R122"
 			(at 205.74 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2391,7 +2391,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R124")
+					(reference "R122")
 					(unit 1)
 				)
 			)
@@ -2491,7 +2491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "505a0168-9bc4-44c9-aa54-c1cf69bfad4c")
-		(property "Reference" "R123"
+		(property "Reference" "R121"
 			(at 205.74 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2555,7 +2555,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R123")
+					(reference "R121")
 					(unit 1)
 				)
 			)
@@ -2595,7 +2595,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
 			(at 171.45 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3045,18 +3045,6 @@
 				)
 			)
 		)
-		(property "Height" "1.7"
-			(at 147.32 454.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
 		(pin "8"
 			(uuid "3357a0d0-523b-4d90-aea5-c3501b29c54e")
 		)
@@ -3101,7 +3089,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7aa99ae4-1396-469f-bae1-910289ecf068")
-		(property "Reference" "R119"
+		(property "Reference" "R117"
 			(at 104.394 71.374 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3165,7 +3153,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R119")
+					(reference "R117")
 					(unit 1)
 				)
 			)
@@ -3356,7 +3344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a63592c1-556e-4722-a73b-e75ced1d2a4d")
-		(property "Reference" "R122"
+		(property "Reference" "R120"
 			(at 161.29 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3420,7 +3408,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R122")
+					(reference "R120")
 					(unit 1)
 				)
 			)
@@ -3438,7 +3426,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "add2248b-d381-4ffc-bd36-e8960cd49294")
-		(property "Reference" "R120"
+		(property "Reference" "R118"
 			(at 113.03 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3502,7 +3490,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R120")
+					(reference "R118")
 					(unit 1)
 				)
 			)

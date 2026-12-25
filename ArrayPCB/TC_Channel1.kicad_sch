@@ -1111,7 +1111,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02272a13-1656-4cb4-ae00-ff76a0097f5c")
-		(property "Reference" "R90"
+		(property "Reference" "R88"
 			(at 37.084 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1184,7 +1184,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/3ea09f7f-b12a-4b7e-b59b-0595e5ebc748/a0d699f7-c82c-496a-8e17-47c985658923"
-					(reference "R90")
+					(reference "R88")
 					(unit 1)
 				)
 			)
@@ -1277,7 +1277,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3014a5b0-12e3-4648-a928-92fc83891f1c")
-		(property "Reference" "R89"
+		(property "Reference" "R87"
 			(at 36.576 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1350,7 +1350,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/3ea09f7f-b12a-4b7e-b59b-0595e5ebc748/a0d699f7-c82c-496a-8e17-47c985658923"
-					(reference "R89")
+					(reference "R87")
 					(unit 1)
 				)
 			)
@@ -1457,7 +1457,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7804c206-9b4d-4f20-81f8-6113cbcf557d")
-		(property "Reference" "R91"
+		(property "Reference" "R89"
 			(at 46.99 63.754 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1530,7 +1530,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/3ea09f7f-b12a-4b7e-b59b-0595e5ebc748/a0d699f7-c82c-496a-8e17-47c985658923"
-					(reference "R91")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -1713,7 +1713,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4f4c9b3-55f9-4ea6-a102-858701594d04")
-		(property "Reference" "R92"
+		(property "Reference" "R90"
 			(at 46.99 76.454 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1786,7 +1786,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/3ea09f7f-b12a-4b7e-b59b-0595e5ebc748/a0d699f7-c82c-496a-8e17-47c985658923"
-					(reference "R92")
+					(reference "R90")
 					(unit 1)
 				)
 			)

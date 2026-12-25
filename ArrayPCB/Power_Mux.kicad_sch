@@ -1849,7 +1849,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b5b7fd6-b1a2-49bf-aab6-5b1c87c9f917")
-		(property "Reference" "R109"
+		(property "Reference" "R107"
 			(at 78.994 67.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1928,7 +1928,7 @@
 			)
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/04c84b7d-ce93-4f17-9331-c78a878f3bb4"
-					(reference "R109")
+					(reference "R107")
 					(unit 1)
 				)
 			)
