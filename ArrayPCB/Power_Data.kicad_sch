@@ -632,12 +632,6 @@
 		)
 	)
 	(junction
-		(at 152.4 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0899bd3b-eb3e-4de9-a393-b2872b4da1f5")
-	)
-	(junction
 		(at 189.23 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -672,18 +666,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "93ae38ab-fab8-47d7-8ff2-3de950245cab")
-	)
-	(junction
-		(at 92.71 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "992e30a9-b2e1-406a-9f34-a563ba4b4928")
-	)
-	(junction
-		(at 81.28 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9f47f9eb-ad81-4037-8476-e502f797974b")
 	)
 	(junction
 		(at 193.04 29.21)
@@ -791,7 +773,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 29.21) (xy 99.06 29.21)
+			(xy 73.66 29.21) (xy 99.06 29.21)
 		)
 		(stroke
 			(width 0)
@@ -838,16 +820,6 @@
 			(type default)
 		)
 		(uuid "50ac1eb8-4a1d-4b4d-bc88-b5569f2c6a34")
-	)
-	(wire
-		(pts
-			(xy 92.71 29.21) (xy 92.71 19.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51052354-dca7-4417-80fe-24bd65b52fbd")
 	)
 	(wire
 		(pts
@@ -921,36 +893,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 19.05) (xy 114.3 19.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "714eea5a-25c7-44a6-b2e8-d1714dd451de")
-	)
-	(wire
-		(pts
-			(xy 81.28 29.21) (xy 81.28 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e43d4e5-bdc9-4118-9647-46e924883091")
-	)
-	(wire
-		(pts
-			(xy 73.66 29.21) (xy 81.28 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84e67b40-8043-4d5b-a487-92f7aa3a26bd")
-	)
-	(wire
-		(pts
 			(xy 200.66 48.26) (xy 200.66 59.69)
 		)
 		(stroke
@@ -1011,16 +953,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 19.05) (xy 142.24 19.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a53926ec-edfe-4489-bda8-cd080be329fb")
-	)
-	(wire
-		(pts
 			(xy 48.26 20.32) (xy 34.29 20.32)
 		)
 		(stroke
@@ -1028,16 +960,6 @@
 			(type default)
 		)
 		(uuid "a60d6ff3-43a1-4daf-bf5a-d0129140c568")
-	)
-	(wire
-		(pts
-			(xy 142.24 19.05) (xy 142.24 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b46ea982-20ce-4175-a95a-25e1d65342f1")
 	)
 	(wire
 		(pts
@@ -1058,6 +980,16 @@
 			(type default)
 		)
 		(uuid "bb8c5299-2caf-4772-a1e2-4461cf910586")
+	)
+	(wire
+		(pts
+			(xy 142.24 24.13) (xy 142.24 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "beab0338-74a0-458a-9e7b-a976563c2e71")
 	)
 	(wire
 		(pts
@@ -1201,7 +1133,7 @@
 	)
 	(hierarchical_label "+12V"
 		(shape output)
-		(at 142.24 19.05 90)
+		(at 142.24 24.13 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1375,7 +1307,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "014f0bd6-6aec-43b2-9cca-0187a548c1f1")
-		(property "Reference" "TP9"
+		(property "Reference" "TP7"
 			(at 191.77 50.0379 0)
 			(hide yes)
 			(show_name no)
@@ -1437,166 +1369,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "TP9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:Jumper_2_Bridged")
-		(at 119.38 19.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "081a0d25-1be3-4d57-ace1-d06c3990fd1f")
-		(property "Reference" "JP2"
-			(at 119.38 13.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Jumper_2_Bridged"
-			(at 119.38 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 119.38 19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jumper, 2-pole, closed/bridged"
-			(at 119.38 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6ad00c8f-fa31-45fb-ad2b-65cd1ea1bbfd")
-		)
-		(pin "2"
-			(uuid "86065c41-6d68-466b-b211-1f2f8cdcbfa5")
-		)
-		(instances
-			(project "ArrayPCB"
-				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 152.4 29.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0ea18882-905d-4a1a-af5d-a13930d4ed44")
-		(property "Reference" "TP8"
-			(at 154.94 24.6379 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PP"
-			(at 150.876 23.876 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 152.4 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "97a955d8-76af-444d-9334-2c3515ba148f")
-		)
-		(instances
-			(project "ArrayPCB"
-				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "TP8")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -1704,7 +1477,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26e3487a-ba82-460c-ace2-f0d9cb42b426")
-		(property "Reference" "TP10"
+		(property "Reference" "TP8"
 			(at 195.58 24.6379 0)
 			(hide yes)
 			(show_name no)
@@ -1766,7 +1539,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "TP10")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -1783,7 +1556,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31efda57-0163-4d69-ab84-395ca7e3f334")
-		(property "Reference" "TP11"
+		(property "Reference" "TP9"
 			(at 194.8179 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -1845,7 +1618,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "TP11")
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -2106,85 +1879,6 @@
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
 					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 81.28 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ffd2126c-e6ac-41cd-8bc2-cb6fcd92967d")
-		(property "Reference" "TP7"
-			(at 83.82 23.3679 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Vin"
-			(at 79.756 22.606 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 81.28 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ae552a1c-d69f-45f8-ac0e-5c1d9ab8fa38")
-		)
-		(instances
-			(project "ArrayPCB"
-				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d"
-					(reference "TP7")
 					(unit 1)
 				)
 			)

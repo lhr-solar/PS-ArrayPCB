@@ -14457,7 +14457,7 @@
 		(uuid "e5a7756d-ba1d-4465-b669-95c96917517c")
 	)
 	(hierarchical_label "GND"
-		(shape output)
+		(shape input)
 		(at 68.58 67.31 270)
 		(effects
 			(font
@@ -14468,7 +14468,7 @@
 		(uuid "0ce6c152-faf5-4894-a032-ff0b4af807e4")
 	)
 	(hierarchical_label "GND"
-		(shape output)
+		(shape input)
 		(at 199.39 53.34 270)
 		(effects
 			(font
@@ -14479,7 +14479,7 @@
 		(uuid "66b23246-6762-443d-b327-253f1c9b3c43")
 	)
 	(hierarchical_label "LED_EN"
-		(shape output)
+		(shape input)
 		(at 273.05 24.13 90)
 		(effects
 			(font
@@ -14501,7 +14501,7 @@
 		(uuid "734087f9-8871-44ca-87a1-e8afd1ce476a")
 	)
 	(hierarchical_label "GND"
-		(shape output)
+		(shape input)
 		(at 273.05 53.34 270)
 		(effects
 			(font
@@ -14512,7 +14512,7 @@
 		(uuid "881722ca-ad2f-4856-9216-cd09bb37135c")
 	)
 	(hierarchical_label "GND"
-		(shape output)
+		(shape input)
 		(at 97.79 59.69 270)
 		(effects
 			(font
@@ -14523,7 +14523,7 @@
 		(uuid "8e37ebf6-0c5a-4c67-92b4-4e0a02f32698")
 	)
 	(hierarchical_label "Vin"
-		(shape output)
+		(shape input)
 		(at 199.39 36.83 90)
 		(effects
 			(font
@@ -14534,7 +14534,7 @@
 		(uuid "9f19792c-d1bd-4f8d-bde4-a1a9bd9e542e")
 	)
 	(hierarchical_label "GND"
-		(shape output)
+		(shape input)
 		(at 153.67 57.15 270)
 		(effects
 			(font
@@ -14545,7 +14545,7 @@
 		(uuid "9ff134a9-c486-4c4c-8b48-a265fc6b6f0c")
 	)
 	(hierarchical_label "IADJ PWM"
-		(shape output)
+		(shape input)
 		(at 240.03 30.48 0)
 		(effects
 			(font
@@ -15025,7 +15025,7 @@
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/b4045106-c3d0-49fb-9ecf-c6c66b8358b7"
-					(reference "R115")
+					(reference "R117")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
@@ -15136,7 +15136,7 @@
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/b4045106-c3d0-49fb-9ecf-c6c66b8358b7"
-					(reference "R114")
+					(reference "R116")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
@@ -15475,7 +15475,7 @@
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/b4045106-c3d0-49fb-9ecf-c6c66b8358b7"
-					(reference "R112")
+					(reference "R114")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
@@ -15928,7 +15928,7 @@
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/b4045106-c3d0-49fb-9ecf-c6c66b8358b7"
-					(reference "R110")
+					(reference "R112")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
@@ -16267,7 +16267,7 @@
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/b4045106-c3d0-49fb-9ecf-c6c66b8358b7"
-					(reference "R113")
+					(reference "R115")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
@@ -16607,7 +16607,7 @@
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/b4045106-c3d0-49fb-9ecf-c6c66b8358b7"
-					(reference "R111")
+					(reference "R113")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"
@@ -16718,7 +16718,7 @@
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/b4045106-c3d0-49fb-9ecf-c6c66b8358b7"
-					(reference "R116")
+					(reference "R118")
 					(unit 1)
 				)
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bb7295fd-31d7-4050-8f14-b0875b3c254f"

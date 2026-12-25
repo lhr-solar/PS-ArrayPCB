@@ -14,8 +14,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -7.62 10.16 0)
+			(property "Reference" "U3"
+				(at 7.62 11.684 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,7 +25,7 @@
 				)
 			)
 			(property "Value" "ADS1118IDGS"
-				(at 2.54 10.16 0)
+				(at 8.382 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -56,7 +56,7 @@
 					)
 				)
 			)
-			(property "Description" "16-bit 860 SPS 4-ch delta-sigma ADC, PGA, internal temp sensor, SPI"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -67,7 +67,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C55347"
+			(property "P/N" "ADS1118IDGSR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -81,7 +81,7 @@
 			(symbol "ADS1118IDGS_0_1"
 				(rectangle
 					(start -7.62 7.62)
-					(end 7.62 -7.62)
+					(end 24.13 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -93,7 +93,7 @@
 			)
 			(symbol "ADS1118IDGS_1_1"
 				(pin input line
-					(at 12.7 5.08 180)
+					(at 29.21 5.08 180)
 					(length 5.08)
 					(name "SCLK"
 						(effects
@@ -111,7 +111,7 @@
 					)
 				)
 				(pin input line
-					(at 12.7 -5.08 180)
+					(at 29.21 -5.08 180)
 					(length 5.08)
 					(name "~{CS}"
 						(effects
@@ -129,7 +129,7 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -12.7 90)
+					(at 7.62 -12.7 90)
 					(length 5.08)
 					(name "GND"
 						(effects
@@ -237,7 +237,7 @@
 					)
 				)
 				(pin output line
-					(at 12.7 -2.54 180)
+					(at 29.21 -2.54 180)
 					(length 5.08)
 					(name "DOUT/~{DRDY}"
 						(effects
@@ -255,7 +255,7 @@
 					)
 				)
 				(pin input line
-					(at 12.7 2.54 180)
+					(at 29.21 2.54 180)
 					(length 5.08)
 					(name "DIN"
 						(effects
@@ -1947,8 +1947,8 @@
 		(uuid "8220a498-6a92-4ecb-a97d-dff567ae3479")
 	)
 	(rectangle
-		(start 156.21 24.13)
-		(end 189.23 34.29)
+		(start 52.07 97.79)
+		(end 85.09 107.95)
 		(stroke
 			(width 0)
 			(type default)
@@ -1960,7 +1960,7 @@
 	)
 	(rectangle
 		(start 99.06 24.13)
-		(end 154.94 69.85)
+		(end 200.914 69.85)
 		(stroke
 			(width 0)
 			(type default)
@@ -1984,7 +1984,7 @@
 	)
 	(text "ADS1118"
 		(exclude_from_sim no)
-		(at 98.806 23.368 0)
+		(at 99.06 22.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1995,7 +1995,7 @@
 	)
 	(text "Thermocouple Channels"
 		(exclude_from_sim no)
-		(at 51.816 23.368 0)
+		(at 52.07 22.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2003,6 +2003,16 @@
 			(justify left)
 		)
 		(uuid "5977ffba-6389-463e-8187-6871461be841")
+	)
+	(text "Breakdown: min 4.5V\nESD Clamp: 7.5V"
+		(exclude_from_sim no)
+		(at 110.998 90.678 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9d49585b-33db-4922-bdee-851b83741edb")
 	)
 	(text "Thermocouple ESD"
 		(exclude_from_sim no)
@@ -2017,7 +2027,7 @@
 	)
 	(text "Test Point"
 		(exclude_from_sim no)
-		(at 155.956 23.368 0)
+		(at 52.07 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2028,7 +2038,7 @@
 	)
 	(text "SPI test points + ESD are on the root sheet"
 		(exclude_from_sim no)
-		(at 155.956 35.56 0)
+		(at 52.07 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2044,26 +2054,26 @@
 		(uuid "4245343d-2a93-4916-946c-c8432e5684ac")
 	)
 	(junction
-		(at 133.35 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d9db7b3-4f44-411d-99d0-1b0d11bbe468")
-	)
-	(junction
 		(at 133.35 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "da92cc13-ddf5-4490-bc5d-67957689e702")
 	)
 	(junction
-		(at 135.89 67.31)
+		(at 133.35 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e3685c77-f54f-4b66-a177-f382b5b523cd")
+	)
+	(junction
+		(at 152.4 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f89e447a-8f81-4063-bb6a-bb291b09337b")
 	)
 	(wire
 		(pts
-			(xy 123.19 36.83) (xy 123.19 39.37)
+			(xy 123.19 36.83) (xy 123.19 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2073,7 +2083,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 36.83) (xy 133.35 39.37)
+			(xy 133.35 36.83) (xy 133.35 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2133,7 +2143,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 39.37) (xy 133.35 39.37)
+			(xy 123.19 38.1) (xy 133.35 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2153,7 +2163,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 67.31) (xy 135.89 67.31)
+			(xy 148.59 67.31) (xy 152.4 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2170,6 +2180,16 @@
 			(type default)
 		)
 		(uuid "380a86bd-6431-40d8-b907-758ecf1aab5a")
+	)
+	(wire
+		(pts
+			(xy 148.59 53.34) (xy 157.48 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38717217-8bf6-4e25-8fda-45332e9ef36d")
 	)
 	(wire
 		(pts
@@ -2243,7 +2263,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 67.31) (xy 132.08 55.88)
+			(xy 148.59 67.31) (xy 148.59 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2253,13 +2273,13 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 53.34) (xy 142.24 53.34)
+			(xy 148.59 48.26) (xy 157.48 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "70b94f56-9d6b-48ac-bf65-55f120e2ce2a")
+		(uuid "52e9c3f4-2d06-4fbb-945f-5662c3e23e55")
 	)
 	(wire
 		(pts
@@ -2293,7 +2313,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 67.31) (xy 142.24 67.31)
+			(xy 152.4 67.31) (xy 158.75 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2323,7 +2343,17 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 67.31) (xy 119.38 63.5)
+			(xy 148.59 45.72) (xy 157.48 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91cda453-182e-4e3b-a262-f6ab425bc77a")
+	)
+	(wire
+		(pts
+			(xy 127 67.31) (xy 127 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2363,7 +2393,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 30.48) (xy 175.26 30.48)
+			(xy 64.77 104.14) (xy 71.12 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2393,7 +2423,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 57.15) (xy 135.89 59.69)
+			(xy 152.4 57.15) (xy 152.4 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2433,16 +2463,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 48.26) (xy 142.24 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8d1f62f-56ef-43ae-8de3-9c206ee962f8")
-	)
-	(wire
-		(pts
 			(xy 106.68 45.72) (xy 101.6 45.72)
 		)
 		(stroke
@@ -2453,17 +2473,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 45.72) (xy 142.24 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5bc251d-2f29-4b71-b78a-a042de93ad0f")
-	)
-	(wire
-		(pts
-			(xy 133.35 39.37) (xy 134.62 39.37)
+			(xy 133.35 38.1) (xy 134.62 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2473,7 +2483,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 57.15) (xy 135.89 57.15)
+			(xy 158.75 57.15) (xy 152.4 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2676,7 +2686,7 @@
 	)
 	(hierarchical_label "SPI_MISO"
 		(shape output)
-		(at 142.24 53.34 0)
+		(at 157.48 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2687,7 +2697,7 @@
 	)
 	(hierarchical_label "SPI_MOSI"
 		(shape input)
-		(at 142.24 48.26 0)
+		(at 157.48 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2698,7 +2708,7 @@
 	)
 	(hierarchical_label "TC_ADC_CS"
 		(shape input)
-		(at 175.26 30.48 0)
+		(at 71.12 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2720,7 +2730,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape passive)
-		(at 119.38 67.31 180)
+		(at 127 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2731,7 +2741,7 @@
 	)
 	(hierarchical_label "SPI_SCK"
 		(shape input)
-		(at 142.24 45.72 0)
+		(at 157.48 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2753,7 +2763,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape passive)
-		(at 134.62 39.37 0)
+		(at 134.62 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2764,7 +2774,7 @@
 	)
 	(hierarchical_label "TC_ADC_CS"
 		(shape input)
-		(at 142.24 67.31 0)
+		(at 158.75 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2775,7 +2785,7 @@
 	)
 	(hierarchical_label "+3.3V"
 		(shape input)
-		(at 142.24 57.15 0)
+		(at 158.75 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2818,7 +2828,7 @@
 		(dnp no)
 		(uuid "27420b5d-f1dc-4336-a595-176e3170d846")
 		(property "Reference" "U3"
-			(at 124.46 62.23 0)
+			(at 126.746 39.624 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2828,7 +2838,7 @@
 			)
 		)
 		(property "Value" "ADS1118IDGS"
-			(at 126.746 41.402 0)
+			(at 127.762 41.656 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2922,7 +2932,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 168.91 30.48 0)
+		(at 64.77 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2931,8 +2941,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4dbce7cf-5a5b-4a09-b352-eedd235d54e9")
-		(property "Reference" "TP14"
-			(at 159.766 27.432 0)
+		(property "Reference" "TP12"
+			(at 55.626 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2942,7 +2952,7 @@
 			)
 		)
 		(property "Value" "TC_ADC_CS"
-			(at 163.322 29.718 0)
+			(at 59.182 103.378 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2952,7 +2962,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 168.91 30.48 0)
+			(at 64.77 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2963,7 +2973,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 168.91 30.48 0)
+			(at 64.77 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2974,7 +2984,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 168.91 30.48 0)
+			(at 64.77 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2990,7 +3000,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/3ea09f7f-b12a-4b7e-b59b-0595e5ebc748"
-					(reference "TP14")
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -2998,7 +3008,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 135.89 63.5 0)
+		(at 152.4 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3007,8 +3017,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62360416-10a8-4a95-9fb3-7815a89979a4")
-		(property "Reference" "R82"
-			(at 139.7 62.23 0)
+		(property "Reference" "R84"
+			(at 156.21 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3018,7 +3028,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 139.7 64.77 0)
+			(at 156.21 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3028,7 +3038,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 135.89 63.5 0)
+			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3039,7 +3049,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 135.89 63.5 0)
+			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3050,7 +3060,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 63.5 0)
+			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3061,7 +3071,7 @@
 			)
 		)
 		(property "P/N" "0603WAF1002T5E"
-			(at 135.89 63.5 0)
+			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3080,7 +3090,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/3ea09f7f-b12a-4b7e-b59b-0595e5ebc748"
-					(reference "R82")
+					(reference "R84")
 					(unit 1)
 				)
 			)
@@ -3308,7 +3318,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/D5V0P4UR6SO.pdf"
+		(property "Datasheet" "kicad-embed://D5V0P4UR6SO.pdf"
 			(at 64.77 81.28 0)
 			(hide yes)
 			(show_name no)

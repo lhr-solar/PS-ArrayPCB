@@ -5,6 +5,129 @@
 	(uuid "7c99e7a8-7b38-4055-8027-7aa4769ec18b")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -988,6 +1111,12 @@
 		(uuid "6230231d-2a72-4660-bb55-bcd39f06f266")
 	)
 	(junction
+		(at 203.2 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "738b643f-3747-4153-b489-292873f07099")
+	)
+	(junction
 		(at 86.36 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1076,6 +1205,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de7d104c-a93e-47e1-892f-a67e8b0900ae")
+	)
+	(junction
+		(at 171.45 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1d1a6a2-bc90-4c47-bec4-e8d48a5fb798")
 	)
 	(junction
 		(at 74.93 62.23)
@@ -1491,7 +1626,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 63.5) (xy 203.2 73.66)
+			(xy 203.2 63.5) (xy 203.2 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1669,6 +1804,16 @@
 		)
 		(uuid "f9cf1f28-e601-4d43-89e2-4f035e2bbe1d")
 	)
+	(wire
+		(pts
+			(xy 203.2 67.31) (xy 203.2 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fef516ae-55b8-48fd-b0f3-f057315d70e2")
+	)
 	(label "FB"
 		(at 153.67 67.31 180)
 		(effects
@@ -1778,7 +1923,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "073f28a1-656e-40ee-84bf-165a4990b892")
-		(property "Reference" "R119"
+		(property "Reference" "R121"
 			(at 123.19 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1842,7 +1987,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R119")
+					(reference "R121")
 					(unit 1)
 				)
 			)
@@ -1925,6 +2070,164 @@
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
 					(reference "C124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 110.49 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0fc74ac4-71f4-4c2a-97e0-1b0c1829be61")
+		(property "Reference" "TP17"
+			(at 105.9179 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Buck EN"
+			(at 105.664 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 110.49 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fad3c14e-fad4-4c66-81a1-243819b37abf")
+		)
+		(instances
+			(project "ArrayPCB"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 203.2 67.31 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "10ddf63e-3b5a-4626-8120-9031a1f577a1")
+		(property "Reference" "TP19"
+			(at 207.7721 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Buck FB"
+			(at 205.486 69.596 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 203.2 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33533c89-a8ab-427c-8c6f-cd926d3a3da4")
+		)
+		(instances
+			(project "ArrayPCB"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
+					(reference "TP19")
 					(unit 1)
 				)
 			)
@@ -2024,7 +2327,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3eae67c0-c1cb-4d46-a9e5-6bbc4ff4a661")
-		(property "Reference" "R122"
+		(property "Reference" "R124"
 			(at 205.74 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2088,7 +2391,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R122")
+					(reference "R124")
 					(unit 1)
 				)
 			)
@@ -2188,7 +2491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "505a0168-9bc4-44c9-aa54-c1cf69bfad4c")
-		(property "Reference" "R121"
+		(property "Reference" "R123"
 			(at 205.74 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2252,7 +2555,86 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R121")
+					(reference "R123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 171.45 64.77 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56564e58-106e-417e-aa19-82a9f006cc9b")
+		(property "Reference" "TP18"
+			(at 176.0221 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Buck COMP"
+			(at 173.736 67.056 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 171.45 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "518fb1ca-c5b9-4b05-a1b5-5c4f7ba057d6")
+		)
+		(instances
+			(project "ArrayPCB"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
+					(reference "TP18")
 					(unit 1)
 				)
 			)
@@ -2719,7 +3101,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7aa99ae4-1396-469f-bae1-910289ecf068")
-		(property "Reference" "R117"
+		(property "Reference" "R119"
 			(at 104.394 71.374 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2783,7 +3165,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R117")
+					(reference "R119")
 					(unit 1)
 				)
 			)
@@ -2974,7 +3356,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a63592c1-556e-4722-a73b-e75ced1d2a4d")
-		(property "Reference" "R120"
+		(property "Reference" "R122"
 			(at 161.29 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3038,7 +3420,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R120")
+					(reference "R122")
 					(unit 1)
 				)
 			)
@@ -3056,7 +3438,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "add2248b-d381-4ffc-bd36-e8960cd49294")
-		(property "Reference" "R118"
+		(property "Reference" "R120"
 			(at 113.03 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3120,7 +3502,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/bd977374-2ad2-44f8-bd92-47e5cb828f7d/6e92d4fb-44ff-4fc4-819a-32b51ec5cbc6"
-					(reference "R118")
+					(reference "R120")
 					(unit 1)
 				)
 			)

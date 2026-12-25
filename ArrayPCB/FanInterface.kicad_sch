@@ -6882,7 +6882,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "275fd13b-e807-4938-9b84-c1501e75b8c9")
-		(property "Reference" "J19"
+		(property "Reference" "J20"
 			(at 54.61 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6952,7 +6952,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/55fc827c-8bef-4216-b56a-8b9a3b7f561b"
-					(reference "J19")
+					(reference "J20")
 					(unit 1)
 				)
 			)
@@ -7096,7 +7096,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d18bcc1-168c-45ca-acda-b9b0336a19ea")
-		(property "Reference" "J20"
+		(property "Reference" "J21"
 			(at 88.9 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7166,7 +7166,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/55fc827c-8bef-4216-b56a-8b9a3b7f561b"
-					(reference "J20")
+					(reference "J21")
 					(unit 1)
 				)
 			)
@@ -7582,7 +7582,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d34aee5-7015-431a-a21f-8d4502046124")
-		(property "Reference" "TP13"
+		(property "Reference" "TP11"
 			(at 180.34 97.0279 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7643,7 +7643,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/55fc827c-8bef-4216-b56a-8b9a3b7f561b"
-					(reference "TP13")
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -7764,7 +7764,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "babc194a-55e3-4054-9f77-20365d550984")
-		(property "Reference" "TP12"
+		(property "Reference" "TP10"
 			(at 165.1 97.0279 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7825,7 +7825,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14/55fc827c-8bef-4216-b56a-8b9a3b7f561b"
-					(reference "TP12")
+					(reference "TP10")
 					(unit 1)
 				)
 			)

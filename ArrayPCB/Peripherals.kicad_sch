@@ -1922,7 +1922,7 @@
 		(start 15.494 33.528)
 		(end 85.598 66.548)
 		(stroke
-			(width 0.254)
+			(width 0)
 			(type solid)
 		)
 		(fill
@@ -1931,10 +1931,22 @@
 		(uuid "2dc9a871-3173-4d6b-8d25-4f7b5aaeba79")
 	)
 	(rectangle
+		(start 16.002 109.728)
+		(end 101.6 162.306)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "425339bd-971a-4e6a-bb84-24f64e70cb92")
+	)
+	(rectangle
 		(start 209.042 55.626)
 		(end 258.572 154.686)
 		(stroke
-			(width 0.254)
+			(width 0)
 			(type solid)
 		)
 		(fill
@@ -1946,7 +1958,7 @@
 		(start 87.63 31.75)
 		(end 138.43 67.564)
 		(stroke
-			(width 0.254)
+			(width 0)
 			(type solid)
 		)
 		(fill
@@ -1955,10 +1967,22 @@
 		(uuid "694e1998-5dbe-40a1-8d15-f11bdec8dbf7")
 	)
 	(rectangle
-		(start 16.256 73.914)
+		(start 107.696 106.934)
+		(end 201.168 164.592)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7b6dc235-2046-4593-9235-0b44e0e2208f")
+	)
+	(rectangle
+		(start 16.256 73.152)
 		(end 91.948 106.934)
 		(stroke
-			(width 0.254)
+			(width 0)
 			(type solid)
 		)
 		(fill
@@ -1970,7 +1994,7 @@
 		(start 97.536 76.708)
 		(end 168.91 101.6)
 		(stroke
-			(width 0.254)
+			(width 0)
 			(type solid)
 		)
 		(fill
@@ -1980,7 +2004,7 @@
 	)
 	(text "TC"
 		(exclude_from_sim no)
-		(at 87.63 34.29 0)
+		(at 88.646 34.29 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -1992,13 +2016,37 @@
 	)
 	(text "Buttons functions:\n- IV curve mode selector\n- Temp/Irradiance mode selector\n- Go back to main menu or some bs like scroll up and down or something"
 		(exclude_from_sim no)
-		(at 245.11 48.26 0)
+		(at 232.918 48.768 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "5feb348f-7988-4cdd-baad-a9b0137378b1")
+	)
+	(text "Fan Chip"
+		(exclude_from_sim no)
+		(at 108.712 109.22 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "7d4b7908-56d1-4680-9e0a-716a750770fa")
+	)
+	(text "IV Curve Tracer\n"
+		(exclude_from_sim no)
+		(at 17.526 112.268 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "7f4ba2ed-3631-4e7f-8800-a9984eae8d4e")
 	)
 	(text "POT\n"
 		(exclude_from_sim no)
@@ -2058,16 +2106,6 @@
 		)
 		(uuid "f6e21b51-1488-4927-a56d-d72ff5f03e2c")
 	)
-	(text "Isolated Leg on 319K pot is PWR"
-		(exclude_from_sim no)
-		(at 48.26 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "faac3b23-a867-4984-b0e0-27eb5f59332d")
-	)
 	(junction
 		(at 220.98 74.93)
 		(diameter 0)
@@ -2105,12 +2143,6 @@
 		(uuid "aec7272f-2af9-4eae-a702-0a8391502432")
 	)
 	(junction
-		(at 34.29 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c7134b25-fdfa-4718-b58b-199326f0d015")
-	)
-	(junction
 		(at 219.71 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2121,12 +2153,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "da79823e-42b0-403c-9023-46a0f17a0ff3")
-	)
-	(junction
-		(at 60.96 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f0897b62-bcfe-42ef-94a0-22a070b409c1")
 	)
 	(no_connect
 		(at 151.13 93.98)
@@ -2148,7 +2174,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 138.43) (xy 125.73 138.43)
+			(xy 124.46 138.43) (xy 125.73 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2158,7 +2184,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 92.71) (xy 76.2 92.71)
+			(xy 60.96 97.79) (xy 76.2 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2208,7 +2234,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 83.82) (xy 64.77 83.82)
+			(xy 71.12 88.9) (xy 64.77 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2248,7 +2274,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 113.03) (xy 146.05 118.11)
+			(xy 146.05 115.57) (xy 146.05 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2258,7 +2284,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 92.71) (xy 41.91 92.71)
+			(xy 34.29 97.79) (xy 41.91 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2328,23 +2354,13 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 81.28) (xy 25.4 83.82)
+			(xy 25.4 86.36) (xy 25.4 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "42f55ea5-2632-4c0b-b19d-f86eff698394")
-	)
-	(wire
-		(pts
-			(xy 34.29 92.71) (xy 34.29 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44dfc2ba-aaa3-4bf5-b6ab-aa8bfec868ca")
 	)
 	(wire
 		(pts
@@ -2378,7 +2394,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 83.82) (xy 38.1 83.82)
+			(xy 44.45 88.9) (xy 38.1 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2398,7 +2414,17 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 87.63) (xy 60.96 92.71)
+			(xy 189.23 142.24) (xy 189.23 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "593ce9c9-cf9a-4f0f-8e22-df40454ce5db")
+	)
+	(wire
+		(pts
+			(xy 60.96 92.71) (xy 60.96 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2418,7 +2444,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 81.28) (xy 52.07 83.82)
+			(xy 52.07 86.36) (xy 52.07 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2455,16 +2481,6 @@
 			(type default)
 		)
 		(uuid "5f6eab28-54d5-4acf-9360-2ed909464c72")
-	)
-	(wire
-		(pts
-			(xy 60.96 92.71) (xy 60.96 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6105ba63-c213-4f59-a86b-ac62fc5384f1")
 	)
 	(wire
 		(pts
@@ -2528,7 +2544,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 83.82) (xy 57.15 83.82)
+			(xy 52.07 88.9) (xy 57.15 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2558,6 +2574,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 142.24) (xy 177.8 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83715c2f-fc8d-4a7b-b659-7a2ec78f170f")
+	)
+	(wire
+		(pts
 			(xy 100.33 39.37) (xy 100.33 41.91)
 		)
 		(stroke
@@ -2578,7 +2604,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 87.63) (xy 34.29 92.71)
+			(xy 34.29 92.71) (xy 34.29 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2628,7 +2654,17 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 135.89) (xy 168.91 135.89)
+			(xy 177.8 129.54) (xy 177.8 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fce01bc-fb23-41cf-adf3-5a7640f607fe")
+	)
+	(wire
+		(pts
+			(xy 156.21 135.89) (xy 158.75 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2688,6 +2724,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 129.54) (xy 189.23 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1250be0-013c-4cae-8233-e862e5bf70dd")
+	)
+	(wire
+		(pts
 			(xy 120.65 58.42) (xy 120.65 60.96)
 		)
 		(stroke
@@ -2728,7 +2774,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 134.62) (xy 125.73 134.62)
+			(xy 124.46 134.62) (xy 125.73 134.62)
 		)
 		(stroke
 			(width 0)
@@ -2768,7 +2814,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 83.82) (xy 30.48 83.82)
+			(xy 25.4 88.9) (xy 30.48 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2798,7 +2844,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 113.03) (xy 140.97 118.11)
+			(xy 140.97 115.57) (xy 140.97 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2829,7 +2875,7 @@
 	)
 	(hierarchical_label "FAN_ALERT"
 		(shape output)
-		(at 168.91 135.89 0)
+		(at 158.75 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2851,7 +2897,7 @@
 	)
 	(hierarchical_label "Temp Pot"
 		(shape output)
-		(at 41.91 92.71 0)
+		(at 41.91 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2904,6 +2950,17 @@
 		)
 		(uuid "147b4d22-be63-47da-84fc-f58e53d13725")
 	)
+	(hierarchical_label "+3V3"
+		(shape input)
+		(at 177.8 129.54 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1bd6ee5e-7521-47b1-825a-546b63c1a632")
+	)
 	(hierarchical_label "SPI_DC_2"
 		(shape output)
 		(at 29.21 54.61 180)
@@ -2925,17 +2982,6 @@
 			(justify right)
 		)
 		(uuid "1d412fc1-afbb-4786-8b1e-24ff744dee59")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 34.29 95.25 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2354a640-703d-45d1-b484-7e65707f57bf")
 	)
 	(hierarchical_label "+3V3"
 		(shape input)
@@ -2961,7 +3007,7 @@
 	)
 	(hierarchical_label "+3V3"
 		(shape input)
-		(at 52.07 81.28 90)
+		(at 52.07 86.36 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2972,7 +3018,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 44.45 83.82 270)
+		(at 44.45 88.9 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3060,7 +3106,7 @@
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape input)
-		(at 120.65 134.62 180)
+		(at 124.46 134.62 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3069,9 +3115,20 @@
 		)
 		(uuid "53f96691-6a5e-4024-b1da-7bc660143a69")
 	)
+	(hierarchical_label "I2C_SDA"
+		(shape input)
+		(at 177.8 144.78 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "54be423c-f120-456e-96d7-ab8ef03bac65")
+	)
 	(hierarchical_label "+3V3"
 		(shape input)
-		(at 146.05 113.03 90)
+		(at 146.05 115.57 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3079,6 +3136,17 @@
 			(justify left)
 		)
 		(uuid "55413ad1-4e33-4d4d-a370-36612b62a5b3")
+	)
+	(hierarchical_label "+3V3"
+		(shape input)
+		(at 189.23 129.54 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "63fc191b-e6b6-40a8-931c-0a049c73cba8")
 	)
 	(hierarchical_label "Butt2"
 		(shape output)
@@ -3115,7 +3183,7 @@
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape input)
-		(at 120.65 138.43 180)
+		(at 124.46 138.43 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3126,7 +3194,7 @@
 	)
 	(hierarchical_label "+12V"
 		(shape input)
-		(at 140.97 113.03 90)
+		(at 140.97 115.57 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3225,7 +3293,7 @@
 	)
 	(hierarchical_label "Irradiance Pot"
 		(shape output)
-		(at 76.2 92.71 0)
+		(at 76.2 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3313,7 +3381,7 @@
 	)
 	(hierarchical_label "+3V3"
 		(shape input)
-		(at 25.4 81.28 90)
+		(at 25.4 86.36 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3379,7 +3447,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 71.12 83.82 270)
+		(at 71.12 88.9 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3432,20 +3500,20 @@
 		)
 		(uuid "f2f11ee8-6b9b-462f-a9e6-42e24e3a799f")
 	)
-	(hierarchical_label "GND"
+	(hierarchical_label "I2C_SCL"
 		(shape input)
-		(at 60.96 95.25 270)
+		(at 189.23 144.78 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "f50a9b35-7bbf-46d6-a2e7-a52fb5c27cb9")
+		(uuid "f6c58661-2a84-436c-90ec-da09733f890d")
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer")
-		(at 34.29 83.82 270)
+		(at 34.29 88.9 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3456,7 +3524,7 @@
 		(fields_autoplaced yes)
 		(uuid "04411d7a-11dc-4f6e-a57d-b0f321c6af52")
 		(property "Reference" "RV1"
-			(at 34.29 77.47 90)
+			(at 34.29 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3466,7 +3534,7 @@
 			)
 		)
 		(property "Value" "Temp Pot"
-			(at 34.29 80.01 90)
+			(at 34.29 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3476,7 +3544,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 34.29 83.82 0)
+			(at 34.29 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3487,7 +3555,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 83.82 0)
+			(at 34.29 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3498,7 +3566,18 @@
 			)
 		)
 		(property "Description" "Potentiometer"
-			(at 34.29 83.82 0)
+			(at 34.29 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "PTV09A-4020F-B103"
+			(at 34.29 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3538,7 +3617,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0934d5b1-f4d7-4560-8f7d-9f32d79f52bb")
-		(property "Reference" "R78"
+		(property "Reference" "R80"
 			(at 222.25 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3602,7 +3681,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
-					(reference "R78")
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -3700,7 +3779,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12623938-0fc6-4716-96ab-cd4950463646")
-		(property "Reference" "R79"
+		(property "Reference" "R81"
 			(at 223.52 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3764,7 +3843,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
-					(reference "R79")
+					(reference "R81")
 					(unit 1)
 				)
 			)
@@ -4106,7 +4185,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55b2b0ef-07ec-4ea5-bb3c-fb8935ae17ca")
-		(property "Reference" "R81"
+		(property "Reference" "R83"
 			(at 223.52 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4170,7 +4249,7 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
-					(reference "R81")
+					(reference "R83")
 					(unit 1)
 				)
 			)
@@ -4290,7 +4369,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85e1c468-caf5-4ac9-aa59-2556500270ee")
-		(property "Reference" "R80"
+		(property "Reference" "R82"
 			(at 223.52 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4354,7 +4433,89 @@
 		(instances
 			(project "ArrayPCB"
 				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
-					(reference "R80")
+					(reference "R82")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 189.23 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "91a10c05-35d6-47b2-bf21-d6931b6164de")
+		(property "Reference" "R79"
+			(at 191.77 137.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 191.77 139.6999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.452 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 189.23 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "620855e5-f908-406c-8de6-b9f5b01795e3")
+		)
+		(pin "1"
+			(uuid "ff57de80-05a2-41f0-994d-20f5843379d4")
+		)
+		(instances
+			(project "ArrayPCB"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -4441,8 +4602,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Potentiometer")
-		(at 60.96 83.82 270)
+		(lib_id "Device:R")
+		(at 177.8 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4451,29 +4612,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b2726736-4f64-42ae-b0e6-3ac197fe78c8")
-		(property "Reference" "RV2"
-			(at 60.96 77.47 90)
+		(uuid "ae7b6173-af43-48fd-bb61-0c46e4ffb1f9")
+		(property "Reference" "R78"
+			(at 180.34 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "Irradiance Pot"
-			(at 60.96 80.01 90)
+		(property "Value" "10k"
+			(at 180.34 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 83.82 0)
+			(at 176.022 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4484,7 +4647,87 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 83.82 0)
+			(at 177.8 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 177.8 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2ffd9514-b649-4415-9c76-07620387b6c9")
+		)
+		(pin "1"
+			(uuid "03a58e39-90d4-4388-9d4f-0aedfe49008c")
+		)
+		(instances
+			(project "ArrayPCB"
+				(path "/ed158f25-c3fc-41e1-adce-b1d4fe340b13/61d82300-8586-4886-b9e8-cc77e3e46b14"
+					(reference "R78")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer")
+		(at 60.96 88.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2726736-4f64-42ae-b0e6-3ac197fe78c8")
+		(property "Reference" "RV2"
+			(at 60.96 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Irradiance Pot"
+			(at 60.96 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4495,7 +4738,18 @@
 			)
 		)
 		(property "Description" "Potentiometer"
-			(at 60.96 83.82 0)
+			(at 60.96 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "PTV09A-4020F-B103"
+			(at 60.96 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
