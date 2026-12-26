@@ -1656,7 +1656,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-2sqmm_1x02_P7.8mm_D2mm_OD3.9mm"
 			(at 53.34 20.32 0)
 			(hide yes)
 			(show_name no)

@@ -14700,7 +14700,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL7070-XXX"
 			(at 91.44 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -15300,7 +15300,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "VSSAF510HM3:SODFL5226X100N"
 			(at 97.79 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -15324,6 +15324,17 @@
 		)
 		(property "Description" "Schottky diode"
 			(at 97.79 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "VSSAF510HM3"
+			(at 97.79 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15640,7 +15651,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 68.58 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -15978,7 +15989,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 132.08 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -16001,6 +16012,17 @@
 			)
 		)
 		(property "Description" "Diode"
+			(at 132.08 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "BAT46W"
 			(at 132.08 36.83 0)
 			(hide yes)
 			(show_name no)

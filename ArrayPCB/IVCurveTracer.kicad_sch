@@ -62242,7 +62242,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 55.88 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -63167,7 +63167,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
 			(at 38.1 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -63435,7 +63435,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 55.88 58.42 0)
 			(hide yes)
 			(show_name no)
